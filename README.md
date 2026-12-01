@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-11-30` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-01` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 313.2k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 267.1k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 213.3k` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 188.6k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 314.4k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 267.5k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 214.3k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 188.7k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.2k` | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you c... |
-| **06** | `📄 Paper` | **[EchoMERIT: Unifying Clinical Experience, Tool Correction, and ...](https://arxiv.org/abs/2611.37877)** | 🧠 LLMs & Reasoning | `⚡ 9.5` | We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framew... |
-| **07** | `📄 Paper` | **[Localization Is Sufficient for GPS-Denied Aerial Navigation](https://arxiv.org/abs/2611.37888)** | 🎯 RL & Optimization | `⚡ 9.3` | Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation wi... |
-| **08** | `📄 Paper` | **[Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952)** | ⚡ Dev Tools & Infra | `⚡ 9.2` | Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. |
-| **09** | `📄 Paper` | **[Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from...](https://arxiv.org/abs/2611.37929)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We introduce Sat3D-Bench, a benchmark comprising 550 high-quality pairs of satellite images and textured 3D urban scenes curate... |
-| **10** | `📄 Paper` | **[Bowerbird: Evolving and Internalizing Behavioral Strategies fo...](https://arxiv.org/abs/2611.37943)** | ⚡ Dev Tools & Infra | `⚡ 9.0` | we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy interna... |
+| **06** | `📄 Paper` | **[LoopCA: Joint Embodied 4D World Modeling with Looped Computati...](https://arxiv.org/abs/2611.41903)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized ca... |
+| **07** | `📄 Paper` | **[Harness$^2$: Building Robotic Harnesses with a VLM Harness for...](https://arxiv.org/abs/2611.41846)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We present Harness$^2$, in which a coding agent takes over this engineering. |
+| **08** | `📄 Paper` | **[Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Align...](https://arxiv.org/abs/2611.41822)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains a... |
+| **09** | `📄 Paper` | **[Direction-Aware Kinematics-Conditioned Graph Hypernetwork for ...](https://arxiv.org/abs/2611.41838)** | 🧠 LLMs & Reasoning | `⚡ 9.3` | Accurate human trajectory prediction requires modeling not only where pedestrians are, but also how they are moving relative to... |
+| **10** | `📄 Paper` | **[SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal ...](https://arxiv.org/abs/2611.41910)** | ⚡ Dev Tools & Infra | `⚡ 9.2` | We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured ... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
