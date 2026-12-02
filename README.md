@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-01` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-02` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 314.4k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 267.5k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 214.3k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 188.7k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.2k` | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you c... |
-| **06** | `📄 Paper` | **[LoopCA: Joint Embodied 4D World Modeling with Looped Computati...](https://arxiv.org/abs/2611.41903)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized ca... |
-| **07** | `📄 Paper` | **[Harness$^2$: Building Robotic Harnesses with a VLM Harness for...](https://arxiv.org/abs/2611.41846)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We present Harness$^2$, in which a coding agent takes over this engineering. |
-| **08** | `📄 Paper` | **[Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Align...](https://arxiv.org/abs/2611.41822)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains a... |
-| **09** | `📄 Paper` | **[Direction-Aware Kinematics-Conditioned Graph Hypernetwork for ...](https://arxiv.org/abs/2611.41838)** | 🧠 LLMs & Reasoning | `⚡ 9.3` | Accurate human trajectory prediction requires modeling not only where pedestrians are, but also how they are moving relative to... |
-| **10** | `📄 Paper` | **[SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal ...](https://arxiv.org/abs/2611.41910)** | ⚡ Dev Tools & Infra | `⚡ 9.2` | We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured ... |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 315.3k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 267.8k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 215.4k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 188.9k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.3k` | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you c... |
+| **06** | `📄 Paper` | **[Knowing Where Is Not Enough: Evaluating Multimodal Evidence Ac...](https://arxiv.org/abs/2612.02456)** | 🤖 Agents & Systems | `⚡ 9.6` | we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. |
+| **07** | `📄 Paper` | **[GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent ...](https://arxiv.org/abs/2612.02454)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. |
+| **08** | `📄 Paper` | **[WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446)** | 🤖 Agents & Systems | `⚡ 9.2` | We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined ... |
+| **09** | `📄 Paper` | **[SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight...](https://arxiv.org/abs/2612.02447)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this itera... |
+| **10** | `📄 Paper` | **[OpenEmbed: A Family of Frontier Multimodal Embedding Models wi...](https://arxiv.org/abs/2612.02432)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We present OpenEmbed, a family of 0. |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
