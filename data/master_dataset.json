@@ -16,15 +16,15 @@
       "claude-code",
       "developer-tools"
     ],
-    "stars": 317306,
-    "forks": 46476,
+    "stars": 317932,
+    "forks": 46546,
     "language": "JavaScript",
     "published_date": "2026-01-18",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-01",
-      "open_issues": 293,
+      "pushed_at": "2026-12-07",
+      "open_issues": 295,
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -55,15 +55,15 @@
       "anthropic",
       "chatgpt"
     ],
-    "stars": 268643,
-    "forks": 61238,
+    "stars": 268882,
+    "forks": 61313,
     "language": "Python",
     "published_date": "2025-07-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 54407,
+      "pushed_at": "2026-12-07",
+      "open_issues": 54571,
       "license": "MIT",
       "topics": [
         "ai",
@@ -99,15 +99,15 @@
       "ai-scraping",
       "ai-search"
     ],
-    "stars": 217369,
-    "forks": 11652,
+    "stars": 217778,
+    "forks": 11621,
     "language": "TypeScript",
     "published_date": "2024-04-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 891,
+      "pushed_at": "2026-12-06",
+      "open_issues": 908,
       "license": "AGPL-3.0",
       "topics": [
         "ai",
@@ -149,15 +149,15 @@
       "artificial-intelligence",
       "autonomous-agents"
     ],
-    "stars": 188303,
-    "forks": 45816,
+    "stars": 188328,
+    "forks": 45818,
     "language": "Python",
     "published_date": "2023-03-16",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 841,
+      "pushed_at": "2026-12-07",
+      "open_issues": 855,
       "license": "NOASSERTION",
       "topics": [
         "agentic-ai",
@@ -171,10 +171,10 @@
         "autonomous-agents",
         "claude",
         "gpt",
-        "llama-api",
         "llm",
         "mcp",
         "mcp-client",
+        "n8n-alternative",
         "no-code",
         "openai",
         "python",
@@ -200,15 +200,15 @@
       "go",
       "golang"
     ],
-    "stars": 189308,
-    "forks": 19430,
+    "stars": 189437,
+    "forks": 19450,
     "language": "Go",
     "published_date": "2023-06-26",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 4988,
+      "pushed_at": "2026-12-07",
+      "open_issues": 5004,
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -245,15 +245,15 @@
       "chatgpt",
       "chatgpt-prompts"
     ],
-    "stars": 179342,
-    "forks": 22799,
+    "stars": 179400,
+    "forks": 22806,
     "language": "MDX",
     "published_date": "2022-12-05",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 102,
+      "pushed_at": "2026-12-07",
+      "open_issues": 103,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -294,15 +294,15 @@
       "gemma",
       "glm"
     ],
-    "stars": 169671,
-    "forks": 35412,
+    "stars": 169726,
+    "forks": 35420,
     "language": "Python",
     "published_date": "2018-10-29",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1271,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1291,
       "license": "Apache-2.0",
       "topics": [
         "audio",
@@ -344,15 +344,15 @@
       "agentic-workflow",
       "ai"
     ],
-    "stars": 162499,
-    "forks": 25671,
+    "stars": 162567,
+    "forks": 25683,
     "language": "Python",
     "published_date": "2023-04-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1386,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1405,
       "license": "NOASSERTION",
       "topics": [
         "agent",
@@ -394,15 +394,15 @@
       "llm-webui",
       "llms"
     ],
-    "stars": 160344,
-    "forks": 23271,
+    "stars": 160427,
+    "forks": 23281,
     "language": "Svelte",
     "published_date": "2023-10-06",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 285,
+      "pushed_at": "2026-12-07",
+      "open_issues": 211,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -440,15 +440,15 @@
       "anthropic",
       "chatgpt"
     ],
-    "stars": 150442,
-    "forks": 25241,
+    "stars": 150470,
+    "forks": 25249,
     "language": "Python",
     "published_date": "2022-10-17",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 811,
+      "pushed_at": "2026-12-07",
+      "open_issues": 817,
       "license": "MIT",
       "topics": [
         "agents",
@@ -491,15 +491,15 @@
       "claude-code",
       "code-analysis"
     ],
-    "stars": 157538,
-    "forks": 15164,
+    "stars": 157987,
+    "forks": 15196,
     "language": "Python",
     "published_date": "2026-04-03",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 1843,
+      "pushed_at": "2026-12-06",
+      "open_issues": 1865,
       "license": "Apache-2.0",
       "topics": [
         "ai-agents",
@@ -542,15 +542,15 @@
       "instagram-reels",
       "llm"
     ],
-    "stars": 147766,
-    "forks": 23878,
+    "stars": 148149,
+    "forks": 23937,
     "language": "Python",
     "published_date": "2024-03-11",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-03",
-      "open_issues": 93,
+      "open_issues": 99,
       "license": "MIT",
       "topics": [
         "ai-video-generator",
@@ -587,15 +587,15 @@
       "browser-automation",
       "browser-use"
     ],
-    "stars": 122854,
-    "forks": 13765,
+    "stars": 122939,
+    "forks": 13775,
     "language": "Python",
     "published_date": "2024-10-31",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 593,
+      "pushed_at": "2026-12-07",
+      "open_issues": 587,
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -635,15 +635,15 @@
       "claude",
       "claude-code"
     ],
-    "stars": 125132,
-    "forks": 7341,
+    "stars": 125326,
+    "forks": 7358,
     "language": "Go",
     "published_date": "2026-04-04",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 142,
+      "pushed_at": "2026-12-07",
+      "open_issues": 147,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -676,15 +676,15 @@
       "agentic-ai",
       "ai-agents"
     ],
-    "stars": 119825,
-    "forks": 19979,
+    "stars": 120098,
+    "forks": 20026,
     "language": "TypeScript",
     "published_date": "2026-03-02",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 6667,
+      "pushed_at": "2026-12-07",
+      "open_issues": 6752,
       "license": "MIT",
       "topics": [
         "acpx",
@@ -727,8 +727,8 @@
       "deep-learning",
       "finetuning"
     ],
-    "stars": 109614,
-    "forks": 16938,
+    "stars": 109667,
+    "forks": 16943,
     "language": "Jupyter Notebook",
     "published_date": "2023-07-23",
     "discovered_date": "2026-11-13",
@@ -777,15 +777,15 @@
       "deepseek",
       "deepseek-v3"
     ],
-    "stars": 98293,
-    "forks": 25781,
+    "stars": 98370,
+    "forks": 25817,
     "language": "Python",
     "published_date": "2023-02-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 11901,
+      "pushed_at": "2026-12-07",
+      "open_issues": 12037,
       "license": "Apache-2.0",
       "topics": [
         "amd",
@@ -828,15 +828,15 @@
       "claude-code",
       "claude-skills"
     ],
-    "stars": 104064,
-    "forks": 7126,
+    "stars": 104815,
+    "forks": 7184,
     "language": "JavaScript",
     "published_date": "2026-04-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 384,
+      "pushed_at": "2026-12-07",
+      "open_issues": 380,
       "license": "Apache-2.0",
       "topics": [
         "agent-skills",
@@ -879,15 +879,15 @@
       "claude-ai",
       "cli"
     ],
-    "stars": 94980,
-    "forks": 12756,
+    "stars": 95048,
+    "forks": 12771,
     "language": "TypeScript",
     "published_date": "2024-03-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1324,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1330,
       "license": "MIT",
       "topics": [
         "agent",
@@ -965,14 +965,14 @@
       "rag",
       "tutorial"
     ],
-    "stars": 88807,
-    "forks": 11107,
+    "stars": 89138,
+    "forks": 11142,
     "language": "Python",
     "published_date": "2025-09-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-07",
       "open_issues": 195,
       "license": "NOASSERTION",
       "topics": [
@@ -1000,15 +1000,15 @@
       "claude-code",
       "cli"
     ],
-    "stars": 88921,
-    "forks": 5741,
+    "stars": 89000,
+    "forks": 5752,
     "language": "Rust",
     "published_date": "2026-01-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 1748,
+      "pushed_at": "2026-12-06",
+      "open_issues": 1751,
       "license": "Apache-2.0",
       "topics": [
         "agentic-coding",
@@ -1044,15 +1044,15 @@
       "agentic-workflow",
       "ai"
     ],
-    "stars": 86175,
-    "forks": 12180,
+    "stars": 86210,
+    "forks": 12190,
     "language": "Python",
     "published_date": "2025-05-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 985,
+      "pushed_at": "2026-12-07",
+      "open_issues": 986,
       "license": "MIT",
       "topics": [
         "agent",
@@ -1093,15 +1093,15 @@
       "claude-code",
       "compression"
     ],
-    "stars": 81587,
-    "forks": 6444,
+    "stars": 81659,
+    "forks": 6449,
     "language": "Python",
     "published_date": "2026-01-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 385,
+      "pushed_at": "2026-12-07",
+      "open_issues": 393,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1144,15 +1144,15 @@
       "deepseek",
       "fine-tuning"
     ],
-    "stars": 81382,
-    "forks": 7685,
+    "stars": 81875,
+    "forks": 7794,
     "language": "Python",
     "published_date": "2023-11-29",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 799,
+      "pushed_at": "2026-12-07",
+      "open_issues": 765,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1195,8 +1195,8 @@
       "ai-engineering",
       "computer-vision"
     ],
-    "stars": 81768,
-    "forks": 14736,
+    "stars": 81907,
+    "forks": 14780,
     "language": "Python",
     "published_date": "2026-03-18",
     "discovered_date": "2026-11-13",
@@ -1246,15 +1246,15 @@
       "fine-tuning",
       "gemma"
     ],
-    "stars": 76416,
-    "forks": 9431,
+    "stars": 76429,
+    "forks": 9428,
     "language": "Python",
     "published_date": "2023-05-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-01",
-      "open_issues": 1294,
+      "open_issues": 1297,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1297,14 +1297,14 @@
       "developer-tools",
       "dsh"
     ],
-    "stars": 95026,
-    "forks": 2707,
+    "stars": 95497,
+    "forks": 2728,
     "language": "JavaScript",
     "published_date": "2026-09-24",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-07",
       "open_issues": 125,
       "license": "NOASSERTION",
       "topics": [
@@ -1338,15 +1338,15 @@
       "llm",
       "quant"
     ],
-    "stars": 76256,
-    "forks": 59576,
+    "stars": 76535,
+    "forks": 59682,
     "language": "Python",
     "published_date": "2026-01-10",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 72,
+      "pushed_at": "2026-12-07",
+      "open_issues": 55,
       "license": "MIT",
       "topics": [
         "a-stock",
@@ -1376,15 +1376,15 @@
       "anthropic",
       "chatbot"
     ],
-    "stars": 73981,
-    "forks": 12155,
+    "stars": 74224,
+    "forks": 12207,
     "language": "Python",
     "published_date": "2025-05-03",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-02",
-      "open_issues": 29,
+      "pushed_at": "2026-12-07",
+      "open_issues": 25,
       "license": "CC0-1.0",
       "topics": [
         "ai",
@@ -1427,15 +1427,15 @@
       "large-language-models",
       "multiagent"
     ],
-    "stars": 157117,
-    "forks": 10504,
+    "stars": 157136,
+    "forks": 10503,
     "language": "Python",
     "published_date": "2023-02-08",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1429,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1435,
       "license": "MIT",
       "topics": [
         "agents",
@@ -1464,15 +1464,15 @@
       "distributed",
       "hyperparameter-optimization"
     ],
-    "stars": 44468,
-    "forks": 8352,
+    "stars": 44471,
+    "forks": 8360,
     "language": "Python",
     "published_date": "2016-10-25",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 3901,
+      "pushed_at": "2026-12-07",
+      "open_issues": 3930,
       "license": "Apache-2.0",
       "topics": [
         "data-science",
@@ -1515,15 +1515,15 @@
       "graphrag",
       "knowledge-graph"
     ],
-    "stars": 41044,
-    "forks": 5870,
+    "stars": 41059,
+    "forks": 5875,
     "language": "Python",
     "published_date": "2024-10-02",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 242,
+      "pushed_at": "2026-12-07",
+      "open_issues": 246,
       "license": "MIT",
       "topics": [
         "docling",
@@ -1557,7 +1557,7 @@
       "gemini-flash",
       "gemini-pro"
     ],
-    "stars": 39490,
+    "stars": 39502,
     "forks": 2784,
     "language": "Python",
     "published_date": "2025-07-08",
@@ -1599,15 +1599,15 @@
       "gateway",
       "langchain"
     ],
-    "stars": 38263,
-    "forks": 4397,
+    "stars": 38304,
+    "forks": 4404,
     "language": "TypeScript",
     "published_date": "2023-05-18",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1281,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1296,
       "license": "NOASSERTION",
       "topics": [
         "ai-gateway",
@@ -1650,15 +1650,15 @@
       "llm",
       "llm-agent"
     ],
-    "stars": 37239,
-    "forks": 3997,
+    "stars": 37275,
+    "forks": 4001,
     "language": "Python",
     "published_date": "2024-01-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
-      "open_issues": 872,
+      "pushed_at": "2026-12-07",
+      "open_issues": 865,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1693,15 +1693,15 @@
       "agents",
       "ai"
     ],
-    "stars": 27173,
-    "forks": 3544,
+    "stars": 27177,
+    "forks": 3549,
     "language": "Python",
     "published_date": "2019-11-14",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 153,
+      "pushed_at": "2026-12-07",
+      "open_issues": 151,
       "license": "Apache-2.0",
       "topics": [
         "agent-framework",
@@ -1744,15 +1744,15 @@
       "data-science",
       "deep-learning"
     ],
-    "stars": 22267,
-    "forks": 5856,
+    "stars": 22282,
+    "forks": 5858,
     "language": "Jupyter Notebook",
     "published_date": "2018-05-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-04",
-      "open_issues": 0,
+      "open_issues": 3,
       "license": "MIT",
       "topics": [
         "algorithmic-trading",
@@ -1838,15 +1838,15 @@
       "model-para",
       "transformers"
     ],
-    "stars": 18630,
-    "forks": 4830,
+    "stars": 18640,
+    "forks": 4836,
     "language": "Python",
     "published_date": "2019-03-21",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 2312,
+      "pushed_at": "2026-12-07",
+      "open_issues": 2307,
       "license": "NOASSERTION",
       "topics": [
         "large-language-models",
@@ -1913,7 +1913,7 @@
       "llm"
     ],
     "stars": 13775,
-    "forks": 1564,
+    "forks": 1565,
     "language": "Python",
     "published_date": "2023-05-04",
     "discovered_date": "2026-11-13",
@@ -1950,15 +1950,15 @@
       "embeddings",
       "information-retrieval"
     ],
-    "stars": 13784,
-    "forks": 1112,
+    "stars": 13799,
+    "forks": 1119,
     "language": "Python",
     "published_date": "2020-08-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 34,
+      "pushed_at": "2026-12-06",
+      "open_issues": 23,
       "license": "Apache-2.0",
       "topics": [
         "agents",
@@ -2001,15 +2001,15 @@
       "machine-learning",
       "ml"
     ],
-    "stars": 201409,
-    "forks": 77315,
+    "stars": 201474,
+    "forks": 77324,
     "language": "C++",
     "published_date": "2015-11-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 3488,
+      "pushed_at": "2026-12-07",
+      "open_issues": 3503,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -2040,15 +2040,15 @@
       "machine-learning",
       "neural-network"
     ],
-    "stars": 105998,
-    "forks": 30704,
+    "stars": 106039,
+    "forks": 30708,
     "language": "Python",
     "published_date": "2016-08-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 19216,
+      "pushed_at": "2026-12-07",
+      "open_issues": 19215,
       "license": "NOASSERTION",
       "topics": [
         "autograd",
@@ -2079,15 +2079,15 @@
       "machine-learning-algorithms",
       "machinelearning"
     ],
-    "stars": 92645,
-    "forks": 23025,
+    "stars": 92660,
+    "forks": 23027,
     "language": "Jupyter Notebook",
     "published_date": "2021-03-03",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-02",
-      "open_issues": 34,
+      "pushed_at": "2026-12-06",
+      "open_issues": 35,
       "license": "MIT",
       "topics": [
         "data-science",
@@ -2122,15 +2122,15 @@
       "computational-physics",
       "computer-architecture"
     ],
-    "stars": 85117,
-    "forks": 11683,
+    "stars": 85136,
+    "forks": 11681,
     "language": "Other",
     "published_date": "2016-10-21",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-11-28",
-      "open_issues": 4,
+      "pushed_at": "2026-12-07",
+      "open_issues": 5,
       "license": "",
       "topics": [
         "algorithms",
@@ -2222,15 +2222,15 @@
       "ocr",
       "ocr-engine"
     ],
-    "stars": 77799,
+    "stars": 77812,
     "forks": 10938,
     "language": "C++",
     "published_date": "2014-08-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 495,
+      "pushed_at": "2026-12-07",
+      "open_issues": 506,
       "license": "Apache-2.0",
       "topics": [
         "hacktoberfest",
@@ -2304,15 +2304,15 @@
       "python",
       "statistics"
     ],
-    "stars": 68498,
-    "forks": 27763,
+    "stars": 68515,
+    "forks": 27770,
     "language": "Python",
     "published_date": "2010-08-17",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 2163,
+      "pushed_at": "2026-12-07",
+      "open_issues": 2165,
       "license": "BSD-3-Clause",
       "topics": [
         "data-analysis",
@@ -2341,14 +2341,14 @@
       "neural-networks"
     ],
     "stars": 64462,
-    "forks": 19817,
+    "forks": 19818,
     "language": "Python",
     "published_date": "2015-03-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-04",
-      "open_issues": 372,
+      "open_issues": 374,
       "license": "Apache-2.0",
       "topics": [
         "data-science",
@@ -2379,15 +2379,15 @@
       "instance-segmentation",
       "machine-learning"
     ],
-    "stars": 64032,
-    "forks": 12076,
+    "stars": 64053,
+    "forks": 12083,
     "language": "Python",
     "published_date": "2022-09-11",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 59,
+      "pushed_at": "2026-12-07",
+      "open_issues": 68,
       "license": "AGPL-3.0",
       "topics": [
         "computer-vision",
@@ -2430,15 +2430,15 @@
       "deep-learning",
       "hacktoberfest"
     ],
-    "stars": 51947,
-    "forks": 5026,
+    "stars": 51965,
+    "forks": 5030,
     "language": "Python",
     "published_date": "2022-11-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 55,
+      "pushed_at": "2026-12-07",
+      "open_issues": 57,
       "license": "MIT",
       "topics": [
         "classification",
@@ -2480,15 +2480,15 @@
       "julia-language",
       "julialang"
     ],
-    "stars": 49325,
-    "forks": 5973,
+    "stars": 49324,
+    "forks": 5976,
     "language": "Julia",
     "published_date": "2011-04-21",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 4390,
+      "pushed_at": "2026-12-07",
+      "open_issues": 4389,
       "license": "MIT",
       "topics": [
         "hacktoberfest",
@@ -2521,14 +2521,14 @@
       "django",
       "dms"
     ],
-    "stars": 49004,
-    "forks": 3487,
+    "stars": 49035,
+    "forks": 3495,
     "language": "Python",
     "published_date": "2022-02-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-07",
       "open_issues": 6,
       "license": "GPL-3.0",
       "topics": [
@@ -2564,15 +2564,15 @@
       "automation",
       "dag"
     ],
-    "stars": 47852,
-    "forks": 18508,
+    "stars": 47859,
+    "forks": 18520,
     "language": "Python",
     "published_date": "2015-04-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 2062,
+      "pushed_at": "2026-12-07",
+      "open_issues": 2087,
       "license": "Apache-2.0",
       "topics": [
         "airflow",
@@ -2615,15 +2615,15 @@
       "deep-learning",
       "developer-tools"
     ],
-    "stars": 46651,
-    "forks": 4469,
+    "stars": 46667,
+    "forks": 4472,
     "language": "Python",
     "published_date": "2019-08-24",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1223,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1229,
       "license": "Apache-2.0",
       "topics": [
         "agents",
@@ -2659,15 +2659,15 @@
       "deep-learning",
       "deploy"
     ],
-    "stars": 44252,
-    "forks": 3708,
+    "stars": 44259,
+    "forks": 3709,
     "language": "Python",
     "published_date": "2018-12-19",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-03",
-      "open_issues": 118,
+      "pushed_at": "2026-12-07",
+      "open_issues": 122,
       "license": "Apache-2.0",
       "topics": [
         "data-analysis",
@@ -2704,15 +2704,15 @@
       "deep-learning",
       "gpu"
     ],
-    "stars": 43388,
+    "stars": 43391,
     "forks": 5112,
     "language": "Python",
     "published_date": "2020-01-23",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 1605,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1608,
       "license": "Apache-2.0",
       "topics": [
         "billion-parameters",
@@ -2748,15 +2748,15 @@
       "machine-learning",
       "photography"
     ],
-    "stars": 40513,
-    "forks": 2351,
+    "stars": 40521,
+    "forks": 2350,
     "language": "Go",
     "published_date": "2018-01-27",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 464,
+      "pushed_at": "2026-12-07",
+      "open_issues": 466,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -2785,14 +2785,14 @@
       "machine-learning",
       "research"
     ],
-    "stars": 39662,
-    "forks": 8552,
+    "stars": 39675,
+    "forks": 8553,
     "language": "Jupyter Notebook",
     "published_date": "2018-10-04",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-07",
       "open_issues": 2026,
       "license": "Apache-2.0",
       "topics": [
@@ -2819,15 +2819,15 @@
       "calculator",
       "computer-vision"
     ],
-    "stars": 38038,
-    "forks": 6263,
+    "stars": 38054,
+    "forks": 6266,
     "language": "C++",
     "published_date": "2019-06-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-05",
-      "open_issues": 236,
+      "open_issues": 231,
       "license": "Apache-2.0",
       "topics": [
         "android",
@@ -2867,15 +2867,15 @@
       "hnsw",
       "hybrid-search"
     ],
-    "stars": 35902,
-    "forks": 2886,
+    "stars": 35915,
+    "forks": 2887,
     "language": "Rust",
     "published_date": "2020-05-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 919,
+      "pushed_at": "2026-12-07",
+      "open_issues": 920,
       "license": "Apache-2.0",
       "topics": [
         "ai-search",
@@ -2966,14 +2966,14 @@
       "deeplearning",
       "keras"
     ],
-    "stars": 33767,
-    "forks": 3202,
+    "stars": 33770,
+    "forks": 3201,
     "language": "JavaScript",
     "published_date": "2010-12-26",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-07",
       "open_issues": 18,
       "license": "MIT",
       "topics": [
@@ -3013,15 +3013,15 @@
       "equity-trading",
       "forex"
     ],
-    "stars": 32076,
-    "forks": 4425,
+    "stars": 32105,
+    "forks": 4432,
     "language": "Rust",
     "published_date": "2018-06-25",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 112,
+      "pushed_at": "2026-12-07",
+      "open_issues": 107,
       "license": "LGPL-3.0",
       "topics": [
         "algorithmic-trading-engine",
@@ -3057,15 +3057,15 @@
       "data-science",
       "data-scientists"
     ],
-    "stars": 30391,
-    "forks": 6715,
+    "stars": 30390,
+    "forks": 6717,
     "language": "Other",
     "published_date": "2014-07-05",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-04",
-      "open_issues": 5,
+      "open_issues": 2,
       "license": "MIT",
       "topics": [
         "analytics",
@@ -3098,15 +3098,15 @@
       "image-processing",
       "opencv"
     ],
-    "stars": 91861,
-    "forks": 57152,
+    "stars": 91881,
+    "forks": 57153,
     "language": "C++",
     "published_date": "2012-07-19",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 3003,
+      "pushed_at": "2026-12-07",
+      "open_issues": 3008,
       "license": "Apache-2.0",
       "topics": [
         "c-plus-plus",
@@ -3134,8 +3134,8 @@
       "image-classification",
       "inference"
     ],
-    "stars": 58357,
-    "forks": 17427,
+    "stars": 58360,
+    "forks": 17426,
     "language": "Python",
     "published_date": "2020-05-18",
     "discovered_date": "2026-11-13",
@@ -3188,8 +3188,8 @@
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-02",
-      "open_issues": 363,
+      "pushed_at": "2026-12-07",
+      "open_issues": 366,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -3224,15 +3224,15 @@
       "image-generation",
       "image2image"
     ],
-    "stars": 35037,
-    "forks": 7542,
+    "stars": 35050,
+    "forks": 7547,
     "language": "Python",
     "published_date": "2022-05-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
-      "open_issues": 1687,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1699,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -3270,15 +3270,15 @@
       "cloud-ml",
       "computer-systems"
     ],
-    "stars": 30399,
-    "forks": 3743,
+    "stars": 30410,
+    "forks": 3745,
     "language": "Python",
     "published_date": "2023-09-06",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-06",
-      "open_issues": 5,
+      "pushed_at": "2026-12-07",
+      "open_issues": 7,
       "license": "NOASSERTION",
       "topics": [
         "agentic-ai",
@@ -3365,14 +3365,14 @@
       "boundingbox",
       "computer-vision"
     ],
-    "stars": 28824,
-    "forks": 3817,
+    "stars": 28835,
+    "forks": 3818,
     "language": "TypeScript",
     "published_date": "2019-06-19",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-07",
       "open_issues": 994,
       "license": "Apache-2.0",
       "topics": [
@@ -3455,15 +3455,15 @@
       "interpretability",
       "machine-learning"
     ],
-    "stars": 25912,
+    "stars": 25913,
     "forks": 3824,
     "language": "Jupyter Notebook",
     "published_date": "2016-11-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
-      "open_issues": 1043,
+      "pushed_at": "2026-12-06",
+      "open_issues": 1040,
       "license": "MIT",
       "topics": [
         "deep-learning",
@@ -3494,14 +3494,14 @@
       "neural-network"
     ],
     "stars": 24150,
-    "forks": 6029,
+    "forks": 6027,
     "language": "C++",
     "published_date": "2016-08-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 1501,
+      "pushed_at": "2026-12-07",
+      "open_issues": 1502,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -3532,14 +3532,14 @@
       "caffe",
       "darknet"
     ],
-    "stars": 24159,
+    "stars": 24163,
     "forks": 4572,
     "language": "C++",
     "published_date": "2017-06-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-07",
       "open_issues": 1347,
       "license": "NOASSERTION",
       "topics": [
@@ -3584,14 +3584,14 @@
       "data-visualization"
     ],
     "stars": 23891,
-    "forks": 3149,
+    "forks": 3151,
     "language": "Other",
     "published_date": "2020-11-29",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-03",
-      "open_issues": 65,
+      "open_issues": 68,
       "license": "CC-BY-SA-4.0",
       "topics": [
         "automl",
@@ -3880,8 +3880,8 @@
       "computer-vision",
       "deep-learning"
     ],
-    "stars": 71605,
-    "forks": 13997,
+    "stars": 71642,
+    "forks": 14008,
     "language": "Jupyter Notebook",
     "published_date": "2021-03-03",
     "discovered_date": "2026-11-16",
@@ -3921,15 +3921,15 @@
       "deep-learning",
       "machine-learning"
     ],
-    "stars": 31493,
-    "forks": 3890,
+    "stars": 31494,
+    "forks": 3893,
     "language": "Python",
     "published_date": "2019-03-31",
     "discovered_date": "2026-11-16",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-03",
-      "open_issues": 1254,
+      "open_issues": 1253,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -3959,15 +3959,15 @@
       "multiagent",
       "trading"
     ],
-    "stars": 125515,
-    "forks": 24015,
+    "stars": 125677,
+    "forks": 24047,
     "language": "Python",
     "published_date": "2024-12-28",
     "discovered_date": "2026-11-17",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-04",
-      "open_issues": 160,
+      "open_issues": 164,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -3995,8 +3995,8 @@
       "docx",
       "epub"
     ],
-    "stars": 41191,
-    "forks": 2987,
+    "stars": 41199,
+    "forks": 2986,
     "language": "Python",
     "published_date": "2023-10-30",
     "discovered_date": "2026-11-17",
@@ -4041,14 +4041,14 @@
       "fintech",
       "large-language-models"
     ],
-    "stars": 21700,
-    "forks": 3073,
+    "stars": 21774,
+    "forks": 3082,
     "language": "Jupyter Notebook",
     "published_date": "2023-02-11",
     "discovered_date": "2026-11-19",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-11-18",
+      "pushed_at": "2026-12-07",
       "open_issues": 48,
       "license": "MIT",
       "topics": [
@@ -4174,15 +4174,15 @@
       "book",
       "coding-agent"
     ],
-    "stars": 60889,
-    "forks": 7175,
+    "stars": 60965,
+    "forks": 7190,
     "language": "Python",
     "published_date": "2025-09-09",
     "discovered_date": "2026-11-22",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
-      "open_issues": 9,
+      "pushed_at": "2026-12-07",
+      "open_issues": 15,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -4348,7 +4348,7 @@
       "gpu",
       "machine-learning"
     ],
-    "stars": 28284,
+    "stars": 28287,
     "forks": 7625,
     "language": "Jupyter Notebook",
     "published_date": "2017-09-09",
@@ -4388,14 +4388,14 @@
       "computer-science"
     ],
     "stars": 34952,
-    "forks": 7923,
+    "forks": 7927,
     "language": "C++",
     "published_date": "2016-07-16",
     "discovered_date": "2026-11-28",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-05",
-      "open_issues": 46,
+      "open_issues": 48,
       "license": "MIT",
       "topics": [
         "algorithm",
@@ -4485,8 +4485,8 @@
       "artificial-intelligence",
       "llm"
     ],
-    "stars": 38418,
-    "forks": 4336,
+    "stars": 38432,
+    "forks": 4338,
     "language": "TypeScript",
     "published_date": "2024-04-09",
     "discovered_date": "2026-12-02",
@@ -4530,15 +4530,15 @@
       "finance",
       "fintech"
     ],
-    "stars": 50882,
-    "forks": 8029,
+    "stars": 50908,
+    "forks": 8036,
     "language": "Python",
     "published_date": "2020-08-14",
     "discovered_date": "2026-12-05",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
-      "open_issues": 524,
+      "pushed_at": "2026-12-07",
+      "open_issues": 531,
       "license": "MIT",
       "topics": [
         "algorithmic-trading",
@@ -4764,14 +4764,14 @@
       "fingpt",
       "large-language-models"
     ],
-    "stars": 8527,
-    "forks": 1441,
+    "stars": 8536,
+    "forks": 1442,
     "language": "Python",
     "published_date": "2024-02-27",
     "discovered_date": "2026-12-01",
     "score": 9.7,
     "metadata": {
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-07",
       "open_issues": 84,
       "license": "Apache-2.0",
       "topics": [
@@ -4803,15 +4803,15 @@
       "data-processing",
       "data-science"
     ],
-    "stars": 7305,
+    "stars": 7306,
     "forks": 473,
     "language": "Python",
     "published_date": "2023-08-01",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
-      "pushed_at": "2026-12-03",
-      "open_issues": 155,
+      "pushed_at": "2026-12-07",
+      "open_issues": 147,
       "license": "Apache-2.0",
       "topics": [
         "data",
@@ -4848,15 +4848,15 @@
       "gpt",
       "langchain"
     ],
-    "stars": 6301,
-    "forks": 715,
+    "stars": 6308,
+    "forks": 718,
     "language": "TypeScript",
     "published_date": "2023-01-31",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
-      "pushed_at": "2026-11-26",
-      "open_issues": 201,
+      "pushed_at": "2026-12-07",
+      "open_issues": 206,
       "license": "Apache-2.0",
       "topics": [
         "agent-monitoring",
@@ -4898,14 +4898,14 @@
       "sequence-modeling"
     ],
     "stars": 6118,
-    "forks": 855,
+    "forks": 857,
     "language": "Python",
     "published_date": "2023-12-20",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 198,
+      "pushed_at": "2026-12-07",
+      "open_issues": 202,
       "license": "MIT",
       "topics": [
         "large-language-models",
@@ -5174,8 +5174,8 @@
       "huggingface",
       "huggingface-transformers"
     ],
-    "stars": 6420,
-    "forks": 783,
+    "stars": 6450,
+    "forks": 788,
     "language": "Python",
     "published_date": "2024-02-23",
     "discovered_date": "2026-11-27",
@@ -5349,6 +5349,93 @@
     }
   },
   {
+    "id": "arxiv:2612.07981",
+    "source": "arxiv",
+    "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+    "url": "https://arxiv.org/abs/2612.07981",
+    "authors_or_owner": "Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li et al. (+5)",
+    "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
+    "tl_dr": "we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.6,
+    "metadata": {
+      "arxiv_id": "2612.07981",
+      "pdf_url": "https://arxiv.org/pdf/2612.07981v1",
+      "updated_date": "2026-12-04T18:59:46Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 9
+    }
+  },
+  {
+    "id": "arxiv:2612.07933",
+    "source": "arxiv",
+    "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+    "url": "https://arxiv.org/abs/2612.07933",
+    "authors_or_owner": "Han Liu, Bogdan Georgescu, Pranjal Sahu, Michael Baumgartner et al. (+6)",
+    "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretraining. We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines. Report observations establish the range of clinical properties covered by the reports, while clinical knowledge guides their definitions and category boundaries. The ontology then guides joint alignment of image features with reports, anatomy, findings and attributes to learn a unified image representation. We present a chest CT FM pretrained on about 250K CT images with supervision from 1.7M findings, 1.8M attributes and 12.7M anatomical structures. We evaluate the model on three in-house benchmarks comprising about 41K CT images from lung cancer screening and diagnostic cohorts at multiple institutions, with radiologist annotations and report-derived labels. Our model substantially outperforms existing CT FMs in finding detection and clinical characterization. It also leads the public CT-RATE benchmark under frozen-encoder probing. These results highlight the value of principled ontology design for learning from routine reports and its potential to build medical FMs at scale.",
+    "tl_dr": "We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.6,
+    "metadata": {
+      "arxiv_id": "2612.07933",
+      "pdf_url": "https://arxiv.org/pdf/2612.07933v1",
+      "updated_date": "2026-12-04T18:34:30Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 10
+    }
+  },
+  {
+    "id": "arxiv:2612.07890",
+    "source": "arxiv",
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "url": "https://arxiv.org/abs/2612.07890",
+    "authors_or_owner": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang et al. (+6)",
+    "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
+    "tl_dr": "we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.6,
+    "metadata": {
+      "arxiv_id": "2612.07890",
+      "pdf_url": "https://arxiv.org/pdf/2612.07890v1",
+      "updated_date": "2026-12-04T17:58:05Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 10
+    }
+  },
+  {
     "id": "github:Eigenwise/atomic-agents",
     "source": "github",
     "title": "Eigenwise/atomic-agents",
@@ -5443,14 +5530,14 @@
       "deep-learning",
       "interview"
     ],
-    "stars": 5368,
+    "stars": 5374,
     "forks": 506,
     "language": "Python",
     "published_date": "2023-10-14",
     "discovered_date": "2026-11-13",
     "score": 9.5,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-06",
       "open_issues": 2,
       "license": "GPL-3.0",
       "topics": [
@@ -5633,6 +5720,35 @@
     }
   },
   {
+    "id": "arxiv:2612.07985",
+    "source": "arxiv",
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+    "url": "https://arxiv.org/abs/2612.07985",
+    "authors_or_owner": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys et al. (+1)",
+    "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
+    "tl_dr": "we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.5,
+    "metadata": {
+      "arxiv_id": "2612.07985",
+      "pdf_url": "https://arxiv.org/pdf/2612.07985v1",
+      "updated_date": "2026-12-04T18:59:58Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 5
+    }
+  },
+  {
     "id": "github:AgenticResourceRegistry/AgenticResourceRegistry",
     "source": "github",
     "title": "AgenticResourceRegistry/AgenticResourceRegistry",
@@ -5649,14 +5765,14 @@
       "claude-code",
       "cli-tool"
     ],
-    "stars": 4163,
+    "stars": 4159,
     "forks": 1161,
     "language": "Python",
     "published_date": "2026-03-30",
     "discovered_date": "2026-11-13",
     "score": 9.4,
     "metadata": {
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-06",
       "open_issues": 288,
       "license": "Apache-2.0",
       "topics": [
@@ -5698,15 +5814,15 @@
       "evaluation",
       "large-language-models"
     ],
-    "stars": 4520,
-    "forks": 720,
+    "stars": 4523,
+    "forks": 723,
     "language": "Python",
     "published_date": "2024-03-07",
     "discovered_date": "2026-11-13",
     "score": 9.4,
     "metadata": {
       "pushed_at": "2026-12-01",
-      "open_issues": 40,
+      "open_issues": 64,
       "license": "NOASSERTION",
       "topics": [
         "agi",
@@ -5741,14 +5857,14 @@
       "evaluation"
     ],
     "stars": 4514,
-    "forks": 811,
+    "forks": 814,
     "language": "Python",
     "published_date": "2023-12-01",
     "discovered_date": "2026-11-13",
     "score": 9.4,
     "metadata": {
       "pushed_at": "2026-12-03",
-      "open_issues": 356,
+      "open_issues": 359,
       "license": "Apache-2.0",
       "topics": [
         "chatgpt",
@@ -5952,7 +6068,7 @@
       "deep-learning",
       "distillation"
     ],
-    "stars": 6195,
+    "stars": 6200,
     "forks": 1019,
     "language": "Jupyter Notebook",
     "published_date": "2025-03-04",
@@ -7504,6 +7620,39 @@
     }
   },
   {
+    "id": "arxiv:2612.07869",
+    "source": "arxiv",
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "url": "https://arxiv.org/abs/2612.07869",
+    "authors_or_owner": "Sameer Ambekar, Gexin Huang, Myeongkyun Kang, Beidi Zhao et al. (+4)",
+    "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. First, we adapt the vision encoder with region-level supervised fine-tuning, so that its representations capture both the morphology and the location of the evidence a query refers to. Second, we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons about the evidence before answering. Finally, at inference, PathoVERA selects a consensus box across rotated and reflected views for grounding and reasons before answering for VQA, with no labels or parameter updates. Across public pathology grounding and question-answering benchmarks, PathoVERA improves grounding over baselines and shows greater performance gains from the presence of the image in our image-dependence comparisons. Extensive comparisons show that strengthening visual learning improves grounding more than increasing the decoder's capacity. The improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning.",
+    "tl_dr": "we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons about the evidence before answering.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.2,
+    "metadata": {
+      "arxiv_id": "2612.07869",
+      "pdf_url": "https://arxiv.org/pdf/2612.07869v1",
+      "updated_date": "2026-12-04T17:43:30Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "author_count": 8
+    }
+  },
+  {
     "id": "github:crmne/ruby_llm",
     "source": "github",
     "title": "crmne/ruby_llm",
@@ -7520,15 +7669,15 @@
       "ai",
       "ai-agents"
     ],
-    "stars": 4532,
-    "forks": 553,
+    "stars": 4533,
+    "forks": 554,
     "language": "Ruby",
     "published_date": "2025-01-30",
     "discovered_date": "2026-11-13",
     "score": 9.1,
     "metadata": {
-      "pushed_at": "2026-12-05",
-      "open_issues": 22,
+      "pushed_at": "2026-12-07",
+      "open_issues": 32,
       "license": "MIT",
       "topics": [
         "agent-framework",
@@ -8073,6 +8222,35 @@
     }
   },
   {
+    "id": "arxiv:2612.07885",
+    "source": "arxiv",
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "url": "https://arxiv.org/abs/2612.07885",
+    "authors_or_owner": "Yi-Chia Chen, Simon Frieder",
+    "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure and repeated prefill, and a speculative drafter trained on agent trajectories improves decoding throughput. A server-side trajectory recorder preserves exact token sequences and behavior probabilities, supporting distillation and offline reinforcement learning (RL) on trajectories from the deployed runtime. One selected submission per track uses RL-trained weights, loaded at start-up on ARC-AGI-2 and swapped in after six hours on ARC-AGI-3. Our highest-scoring submissions scored 87.22 on ARC-AGI-2 (four L4 GPUs, twelve hours) and 75.56 on ARC-AGI-3 (one RTX PRO 6000, nine hours) on the public leaderboards. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+    "tl_dr": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.",
+    "primary_category": "agentic_systems",
+    "category_badge": "🤖 Agents & Systems",
+    "tags": [
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 9.0,
+    "metadata": {
+      "arxiv_id": "2612.07885",
+      "pdf_url": "https://arxiv.org/pdf/2612.07885v1",
+      "updated_date": "2026-12-04T17:55:23Z",
+      "all_categories": [
+        "cs.AI"
+      ],
+      "author_count": 2
+    }
+  },
+  {
     "id": "github:zjunlp/LLMAgentPapers",
     "source": "github",
     "title": "zjunlp/LLMAgentPapers",
@@ -8089,14 +8267,14 @@
       "environment",
       "in-context-learning"
     ],
-    "stars": 3152,
+    "stars": 3153,
     "forks": 199,
     "language": "Other",
     "published_date": "2023-05-19",
     "discovered_date": "2026-11-13",
     "score": 8.9,
     "metadata": {
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-06",
       "open_issues": 0,
       "license": "",
       "topics": [
@@ -9568,6 +9746,66 @@
     }
   },
   {
+    "id": "arxiv:2612.07934",
+    "source": "arxiv",
+    "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+    "url": "https://arxiv.org/abs/2612.07934",
+    "authors_or_owner": "Junyi Zhang, Wenli Xiao, Zihan Wang, Jiaxin Ge et al. (+10)",
+    "summary": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. The agent builds the environment, generates data in it, trains a policy, and autonomously iterates this process to develop a policy that deploys in the real world. The agent reasons during development, and the robot runs a fast policy in the real world. We build Cléo, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination.",
+    "tl_dr": "We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos.",
+    "primary_category": "agentic_systems",
+    "category_badge": "🤖 Agents & Systems",
+    "tags": [
+      "cs.RO"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.9,
+    "metadata": {
+      "arxiv_id": "2612.07934",
+      "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
+      "updated_date": "2026-12-04T18:34:49Z",
+      "all_categories": [
+        "cs.RO"
+      ],
+      "author_count": 14
+    }
+  },
+  {
+    "id": "arxiv:2612.07874",
+    "source": "arxiv",
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "url": "https://arxiv.org/abs/2612.07874",
+    "authors_or_owner": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu et al. (+8)",
+    "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+    "tl_dr": "General-purpose language models are emerging as promising tools for predicting mutational effects.",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.AI",
+      "q-bio.QM"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.9,
+    "metadata": {
+      "arxiv_id": "2612.07874",
+      "pdf_url": "https://arxiv.org/pdf/2612.07874v1",
+      "updated_date": "2026-12-04T17:48:34Z",
+      "all_categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "author_count": 12
+    }
+  },
+  {
     "id": "arxiv:2611.17323",
     "source": "arxiv",
     "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
@@ -10884,6 +11122,128 @@
       "all_categories": [
         "cs.CV",
         "cs.AI"
+      ],
+      "author_count": 2
+    }
+  },
+  {
+    "id": "arxiv:2612.07926",
+    "source": "arxiv",
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "url": "https://arxiv.org/abs/2612.07926",
+    "authors_or_owner": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+    "tl_dr": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena.",
+    "primary_category": "open_science",
+    "category_badge": "🌐 Open Models & Data",
+    "tags": [
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.6,
+    "metadata": {
+      "arxiv_id": "2612.07926",
+      "pdf_url": "https://arxiv.org/pdf/2612.07926v1",
+      "updated_date": "2026-12-04T18:31:24Z",
+      "all_categories": [
+        "cs.AI"
+      ],
+      "author_count": 4
+    }
+  },
+  {
+    "id": "arxiv:2612.07925",
+    "source": "arxiv",
+    "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+    "url": "https://arxiv.org/abs/2612.07925",
+    "authors_or_owner": "Aliasghar Arab, Mohammad Rahimi Goloujeh, Kiruthiga Shekar, Jingang Yi",
+    "summary": "We present proLearner, a safe reinforcement learning framework that conducts stunt-level vehicle control the way a professional driver practices: from coach instructions, inside a near-optimal safe action band, through structured phases. We cast the vehicle control problem as a constrained Markov decision process (CMDP) and solve it with a maximum-entropy Soft Actor-Critic (SAC) policy. The SAC support is restricted by coach instructions, and we chain independently specified phase environments with model transfer only, because a single curriculum is brittle at the friction limit. The contributions are a CMDP/SAC formulation with coach-restricted action support, a professional prior with safety and sample-efficiency guarantees under a bounded friction band, and a multi-phase curriculum that transfers only the trained model between independently specified environments. We evaluate $90^{\\circ}$ and $180^{\\circ}$ parallel drift-parks in CARLA simulations and also on a real vehicle. Held-out $90^{\\circ}$ parks reach 100% success on 50 trials at nominal friction; clean $180^{\\circ}$ parks reach about 83% across a friction sweep; and training reaches about 92% success with 0.28 m / $2.2^{\\circ}$ mean terminal error in a 5.5 m slot. Accepted policies are certified by a worst-case test over the modeled tire-road friction range.",
+    "tl_dr": "We present proLearner, a safe reinforcement learning framework that conducts stunt-level vehicle control the way a professional driver practices: from coach ins...",
+    "primary_category": "reinforcement_learning",
+    "category_badge": "🎯 RL & Optimization",
+    "tags": [
+      "cs.RO"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.6,
+    "metadata": {
+      "arxiv_id": "2612.07925",
+      "pdf_url": "https://arxiv.org/pdf/2612.07925v1",
+      "updated_date": "2026-12-04T18:29:34Z",
+      "all_categories": [
+        "cs.RO"
+      ],
+      "author_count": 4
+    }
+  },
+  {
+    "id": "arxiv:2612.07894",
+    "source": "arxiv",
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "url": "https://arxiv.org/abs/2612.07894",
+    "authors_or_owner": "Jungwon Choi, Juho Lee",
+    "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that stabilizes latent prediction and mitigates representation collapse. We evaluate CEPA on the MIMIC multimodal benchmark spanning EHR time-series, chest X-rays, and radiology reports, across three clinical prediction tasks under controlled missing-modality patterns, and on the CMU-MOSEI sentiment benchmark. CEPA achieves comparable or better performance than prior missing-modality methods, with ablations confirming the contribution of adaptive masking and context-conditional alignment. Code is available at https://github.com/jungwon-choi/CEPA.",
+    "tl_dr": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance deg...",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.6,
+    "metadata": {
+      "arxiv_id": "2612.07894",
+      "pdf_url": "https://arxiv.org/pdf/2612.07894v1",
+      "updated_date": "2026-12-04T18:01:50Z",
+      "all_categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "author_count": 2
+    }
+  },
+  {
+    "id": "arxiv:2612.07891",
+    "source": "arxiv",
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "url": "https://arxiv.org/abs/2612.07891",
+    "authors_or_owner": "Duong The Do, Duong Tung Nguyen",
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity kernels, positive-semidefinite (PSD)-stabilized Nyström approximation, and Pearson $χ^2$-distributionally robust support vector machines (SVMs). The resulting classifier admits an exact convex conic formulation, while the low-rank construction reduces the number of distinct training fidelity queries from $Θ(n^2)$ to $O(nm)$ for $m\\ll n$ landmarks. We establish an ambiguity-radius-dependent stability bound in the centered kernel spectral norm and characterize landmark approximation through the Hilbert--Schmidt geometry of quantum states. Building on these results, we derive high-probability finite-shot and end-to-end guarantees that explicitly separate landmark approximation, ridge regularization bias, quantum measurement uncertainty, and numerical optimization error. We investigate the robustness--measurement trade-off across four binary visual recognition benchmarks, including breast-ultrasound and chest-radiograph classification, under controlled subpopulation mixture shifts. Our analysis provides a principled connection between distributional robustness, quantum-kernel geometry, and measurement efficiency, with guarantees on the robust training objective rather than arbitrary out-of-distribution generalization.",
+    "tl_dr": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationall...",
+    "primary_category": "dev_tools_infra",
+    "category_badge": "⚡ Dev Tools & Infra",
+    "tags": [
+      "cs.LG",
+      "cs.CV",
+      "quant-ph"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.6,
+    "metadata": {
+      "arxiv_id": "2612.07891",
+      "pdf_url": "https://arxiv.org/pdf/2612.07891v1",
+      "updated_date": "2026-12-04T17:58:54Z",
+      "all_categories": [
+        "cs.LG",
+        "cs.CV",
+        "quant-ph"
       ],
       "author_count": 2
     }
@@ -12378,6 +12738,155 @@
     }
   },
   {
+    "id": "arxiv:2612.07976",
+    "source": "arxiv",
+    "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+    "url": "https://arxiv.org/abs/2612.07976",
+    "authors_or_owner": "Alican Karaomer, Yordanka Velikova, Liming Kuang, Luca Collorone et al. (+5)",
+    "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
+    "tl_dr": "We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.5,
+    "metadata": {
+      "arxiv_id": "2612.07976",
+      "pdf_url": "https://arxiv.org/pdf/2612.07976v1",
+      "updated_date": "2026-12-04T18:59:07Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 9
+    }
+  },
+  {
+    "id": "arxiv:2612.07968",
+    "source": "arxiv",
+    "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+    "url": "https://arxiv.org/abs/2612.07968",
+    "authors_or_owner": "Feng Yuan, Dingdu Hu, Xi Xuan, Menglei Hua et al. (+5)",
+    "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and regeneration paired with an absolute feasibility certificate, tested via four falsifiable contracts. Combining unary statistics with target-space relational disagreement, QCSI scores every nonempty subset, regenerates from the certified beneficial subset minimizing the upper loss bound under simultaneous Bonferroni feasibility bounds, falls back to certified keep-all when no drop is beneficial, or abstains when no subset qualifies. On BraTS MRI (480 patients), label-informed deletion confirms $+0.0350$ SSIM headroom, while relational and unary evidence complement each other across spatial versus intensity corruptions. On CodeBrain (420 patients), bias-field deletion lowers SSIM whereas noise deletion raises SSIM while harming high-frequency and lesion-boundary fidelity, decoupling utility from corruption labels. On 90 locked patients, QCSI cuts action regret by 73\\% over keep-all and 51\\% over matched soft attenuation, and abstains under negative transfer on cloudy SEN12MS-CR SAR--optical data. Code: https://github.com/exsinger-hub/QCSI",
+    "tl_dr": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather ...",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.5,
+    "metadata": {
+      "arxiv_id": "2612.07968",
+      "pdf_url": "https://arxiv.org/pdf/2612.07968v1",
+      "updated_date": "2026-12-04T18:56:09Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 9
+    }
+  },
+  {
+    "id": "arxiv:2612.07945",
+    "source": "arxiv",
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "url": "https://arxiv.org/abs/2612.07945",
+    "authors_or_owner": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang et al. (+5)",
+    "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in . To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
+    "tl_dr": "We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics.",
+    "primary_category": "dev_tools_infra",
+    "category_badge": "⚡ Dev Tools & Infra",
+    "tags": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.5,
+    "metadata": {
+      "arxiv_id": "2612.07945",
+      "pdf_url": "https://arxiv.org/pdf/2612.07945v1",
+      "updated_date": "2026-12-04T18:41:29Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "author_count": 9
+    }
+  },
+  {
+    "id": "arxiv:2612.07929",
+    "source": "arxiv",
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "url": "https://arxiv.org/abs/2612.07929",
+    "authors_or_owner": "Jinrui Fang, Mingke Tian, Zijie Liu, Zihao Zhu et al. (+5)",
+    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the adaptation of pretrained motion features for Unified Parkinson's Disease Rating Scale (UPDRS) gait-score prediction. BioGait extracts 13 time-varying measurements of pelvis, foot, arm, and postural motion from reconstructed body sequences. These measurements generate feature-wise scales and offsets for residual adaptation, with alignment matched to each encoder's output. Encoder parameters remain fixed while the adaptation modules and classifier are trained. We evaluate BioGait retrospectively across four independently collected institutional cohorts and seven encoders under within-cohort, single-source transfer, and leave-one-cohort-out protocols. Averaged across encoders and protocols, BioGait improves three- and four-class macro-F1 by 8.02 and 6.51 percentage points over matched baselines. The largest gains occur in single-source transfer, where all seven encoders improve and the mean gains reach 14.28 and 11.62 points, respectively. An adapter-only control with POTR further supports the contribution of gait conditioning beyond residual adaptation alone. These findings support explicit biomechanical measurements as conditioning inputs for transferring pretrained motion representations to clinical gait scoring.",
+    "tl_dr": "We propose BioGait, which uses these measurements to guide the adaptation of pretrained motion features for Unified Parkinson's Disease Rating Scale (UPDRS) gait-score prediction.",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.5,
+    "metadata": {
+      "arxiv_id": "2612.07929",
+      "pdf_url": "https://arxiv.org/pdf/2612.07929v1",
+      "updated_date": "2026-12-04T18:32:25Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "author_count": 9
+    }
+  },
+  {
+    "id": "arxiv:2612.07908",
+    "source": "arxiv",
+    "title": "AI Agents Can Self-Govern",
+    "url": "https://arxiv.org/abs/2612.07908",
+    "authors_or_owner": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh et al. (+5)",
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.",
+    "tl_dr": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can als...",
+    "primary_category": "agentic_systems",
+    "category_badge": "🤖 Agents & Systems",
+    "tags": [
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.5,
+    "metadata": {
+      "arxiv_id": "2612.07908",
+      "pdf_url": "https://arxiv.org/pdf/2612.07908v1",
+      "updated_date": "2026-12-04T18:11:45Z",
+      "all_categories": [
+        "cs.AI"
+      ],
+      "author_count": 9
+    }
+  },
+  {
     "id": "arxiv:2611.17309",
     "source": "arxiv",
     "title": "Classical Energies Learn to Reason 1,000x Faster than Looped Models",
@@ -13613,6 +14122,66 @@
     }
   },
   {
+    "id": "arxiv:2612.07984",
+    "source": "arxiv",
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "url": "https://arxiv.org/abs/2612.07984",
+    "authors_or_owner": "George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna et al. (+1)",
+    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
+    "tl_dr": "We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.4,
+    "metadata": {
+      "arxiv_id": "2612.07984",
+      "pdf_url": "https://arxiv.org/pdf/2612.07984v1",
+      "updated_date": "2026-12-04T18:59:56Z",
+      "all_categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "author_count": 5
+    }
+  },
+  {
+    "id": "arxiv:2612.07901",
+    "source": "arxiv",
+    "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.07901",
+    "authors_or_owner": "Davide Fiorentini, Saptarshi Neil Sinha, Subhankar Roy",
+    "summary": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from $K$ VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus. Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration. Beyond accuracy, SCoRE improves answer stability, recovers otherwise unusable responses, and reduces answer-letter bias. Ablations show that a single demonstration, a small sampling budget, label-free consensus, and even the simplest synthetic source can suffice, suggesting that demonstration structure matters more than content. We will open source the code and datasets at: https://github.com/lavi-unibg/synthetic-in-context-learning.",
+    "tl_dr": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real image...",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.4,
+    "metadata": {
+      "arxiv_id": "2612.07901",
+      "pdf_url": "https://arxiv.org/pdf/2612.07901v1",
+      "updated_date": "2026-12-04T18:07:22Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 3
+    }
+  },
+  {
     "id": "arxiv:2611.17226",
     "source": "arxiv",
     "title": "Sheaf-Inspired Structured Scoring Extensions of LightGCN for Collaborative Filtering",
@@ -14439,6 +15008,37 @@
       "updated_date": "2026-12-03T18:59:56Z",
       "all_categories": [
         "cs.CV"
+      ],
+      "author_count": 4
+    }
+  },
+  {
+    "id": "arxiv:2612.07930",
+    "source": "arxiv",
+    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+    "url": "https://arxiv.org/abs/2612.07930",
+    "authors_or_owner": "Leandro Di Bella, Joseph Mimassi, Leon Denis, Adrian Munteanu",
+    "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reliable identity cue available in these regimes. We present SAT, a training-free tracker that injects an 8-band spectral descriptor directly into the data-association cost, with zero learned parameters in the spectral pathway. On the Multispectral Multi-Object Tracking (MMOT) benchmark (8 bands, 395-950nm), SAT achieves Higher Order Tracking Accuracy (HOTA) 55.8 online (+2.2 over BoT-SORT) and 56.5 offline (+2.9), outperforming every training-time modification we tested. A formal analysis derives a O(1/\\sqrt{N}) bound on the spectral sampling noise that predicts a sharp sensitivity cliff, and a descriptor sweep reveals that even an 8-D per-band mean captures the full spectral gain, suggesting a fundamental information limit when targets are small relative to sensor resolution.",
+    "tl_dr": "We present SAT, a training-free tracker that injects an 8-band spectral descriptor directly into the data-association cost, with zero learned parameters in the spectral pathway.",
+    "primary_category": "open_science",
+    "category_badge": "🌐 Open Models & Data",
+    "tags": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.3,
+    "metadata": {
+      "arxiv_id": "2612.07930",
+      "pdf_url": "https://arxiv.org/pdf/2612.07930v1",
+      "updated_date": "2026-12-04T18:32:26Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.RO"
       ],
       "author_count": 4
     }
@@ -15425,6 +16025,132 @@
         "cs.CV"
       ],
       "author_count": 7
+    }
+  },
+  {
+    "id": "arxiv:2612.07966",
+    "source": "arxiv",
+    "title": "A Simple World Action Model",
+    "url": "https://arxiv.org/abs/2612.07966",
+    "authors_or_owner": "Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang et al. (+9)",
+    "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an $L_1$ loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and $π_{0.5}$. Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/",
+    "tl_dr": "We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an $L_1$ loss.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.2,
+    "metadata": {
+      "arxiv_id": "2612.07966",
+      "pdf_url": "https://arxiv.org/pdf/2612.07966v1",
+      "updated_date": "2026-12-04T18:55:57Z",
+      "all_categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "author_count": 13
+    }
+  },
+  {
+    "id": "arxiv:2612.07943",
+    "source": "arxiv",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "url": "https://arxiv.org/abs/2612.07943",
+    "authors_or_owner": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama et al. (+20)",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+    "tl_dr": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models.",
+    "primary_category": "dev_tools_infra",
+    "category_badge": "⚡ Dev Tools & Infra",
+    "tags": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.2,
+    "metadata": {
+      "arxiv_id": "2612.07943",
+      "pdf_url": "https://arxiv.org/pdf/2612.07943v1",
+      "updated_date": "2026-12-04T18:41:24Z",
+      "all_categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "author_count": 24
+    }
+  },
+  {
+    "id": "arxiv:2612.07941",
+    "source": "arxiv",
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "url": "https://arxiv.org/abs/2612.07941",
+    "authors_or_owner": "Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang et al. (+3)",
+    "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+    "tl_dr": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.2,
+    "metadata": {
+      "arxiv_id": "2612.07941",
+      "pdf_url": "https://arxiv.org/pdf/2612.07941v1",
+      "updated_date": "2026-12-04T18:41:07Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "author_count": 7
+    }
+  },
+  {
+    "id": "arxiv:2612.07931",
+    "source": "arxiv",
+    "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+    "url": "https://arxiv.org/abs/2612.07931",
+    "authors_or_owner": "Al Bashir, Razia Sultana Rimi, Partho Ghose, Robert G. Hardin et al. (+2)",
+    "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry. This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit instances and estimating their keypoints directly from RGB images. Geometry-aware instance queries predict fruit regions that guide a support conditioned spatial keypoint estimation module. Keypoint coordinates are decoded from spatial probability distributions, while a distribution-informed pose-quality module improves pose selection without modifying the predicted coordinates. Evaluated on strawberry, apple, and tomato datasets against five multi-instance pose estimation baselines, FruitPoseFormer achieves F1 scores of 94.42%, 82.35%, and 88.22%, respectively, outperforming the strongest baselines by 0.56, 14.66, and 19.61 percentage points. Distribution-informed scoring further improves F1 by up to 8.42 percentage points over native objectness. These results demonstrate the effectiveness of integrating instance detection, spatial keypoint estimation, and pose-quality assessment for multi-instance fruit pose estimation.",
+    "tl_dr": "This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit instances and estimating their keypoints directly from RGB images.",
+    "primary_category": "dev_tools_infra",
+    "category_badge": "⚡ Dev Tools & Infra",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.2,
+    "metadata": {
+      "arxiv_id": "2612.07931",
+      "pdf_url": "https://arxiv.org/pdf/2612.07931v1",
+      "updated_date": "2026-12-04T18:32:41Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 6
     }
   },
   {
@@ -17046,6 +17772,66 @@
     }
   },
   {
+    "id": "arxiv:2612.07939",
+    "source": "arxiv",
+    "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+    "url": "https://arxiv.org/abs/2612.07939",
+    "authors_or_owner": "Ibrahim Ibrahim, Wilm Decré, Jan Swevers",
+    "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and unreachable regions for Reeds-Shepp vehicles, accompanied by a comprehensive representation of the Reeds-Shepp distance function in both cases. Unlike existing approaches, our method computes locally optimal distances and smooth paths globally without discretizing vehicle orientations, motion primitives, or the PDE, and without gradient descent (GD) backtracking, ensuring both accuracy and computational efficiency. Extensive simulations in various environments demonstrate effective improvements over state-of-the-art methods, particularly in complex obstacle-rich scenarios. To facilitate adoption, we provide an open-source solver implemented in C++.",
+    "tl_dr": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represente...",
+    "primary_category": "agentic_systems",
+    "category_badge": "🤖 Agents & Systems",
+    "tags": [
+      "cs.RO",
+      "cs.CG"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.1,
+    "metadata": {
+      "arxiv_id": "2612.07939",
+      "pdf_url": "https://arxiv.org/pdf/2612.07939v1",
+      "updated_date": "2026-12-04T18:39:07Z",
+      "all_categories": [
+        "cs.RO",
+        "cs.CG"
+      ],
+      "author_count": 3
+    }
+  },
+  {
+    "id": "arxiv:2612.07916",
+    "source": "arxiv",
+    "title": "SDFer: A Feed Forward Signed Distance Function Model",
+    "url": "https://arxiv.org/abs/2612.07916",
+    "authors_or_owner": "Vikram Anantha, Seth Isaacson, Ram Vasudevan",
+    "summary": "Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each point in space to its distance to the nearest surface. Existing methods to construct an SDF are either optimization-based, requiring minutes per surface to converge to an accurate representation, or single-image feed-forward models that generate point clouds, NeRFs, or meshes, which must be post-processed into an SDF. This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second. Rather than relying on a rendering loss, SDFer is supervised directly in 3D. It regresses the truncated ground-truth signed distance, regularized by an Eikonal term that keeps the field's gradient at unit norm near the surface and a normal term that aligns this gradient with the ground-truth surface normal. To ensure the model is fast, SDFer uses a single vision encoder and transformer to generate a latent triplane and an MLP to project a bilinear interpolation of the triplane into a TSDF value. Experiments illustrate that SDFer is more accurate than existing single-image feed-forward models, and both faster and more accurate than per-scene optimization methods given a single view.",
+    "tl_dr": "This paper presents SDFer, a feed-forward model which takes one RGB image of an object and returns a continuous Truncated SDF (TSDF) in less than a second.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 8.1,
+    "metadata": {
+      "arxiv_id": "2612.07916",
+      "pdf_url": "https://arxiv.org/pdf/2612.07916v1",
+      "updated_date": "2026-12-04T18:19:12Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 3
+    }
+  },
+  {
     "id": "arxiv:2611.17313",
     "source": "arxiv",
     "title": "Sketching Language Models for Context Attribution",
@@ -18385,6 +19171,126 @@
     }
   },
   {
+    "id": "arxiv:2612.07983",
+    "source": "arxiv",
+    "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+    "url": "https://arxiv.org/abs/2612.07983",
+    "authors_or_owner": "Jaehyeok Kim, Dan Xu",
+    "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
+    "tl_dr": "We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.9,
+    "metadata": {
+      "arxiv_id": "2612.07983",
+      "pdf_url": "https://arxiv.org/pdf/2612.07983v1",
+      "updated_date": "2026-12-04T18:59:52Z",
+      "all_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "author_count": 2
+    }
+  },
+  {
+    "id": "arxiv:2612.07980",
+    "source": "arxiv",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "url": "https://arxiv.org/abs/2612.07980",
+    "authors_or_owner": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+    "tl_dr": "we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model.",
+    "primary_category": "reinforcement_learning",
+    "category_badge": "🎯 RL & Optimization",
+    "tags": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.9,
+    "metadata": {
+      "arxiv_id": "2612.07980",
+      "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
+      "updated_date": "2026-12-04T18:59:39Z",
+      "all_categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "author_count": 4
+    }
+  },
+  {
+    "id": "arxiv:2612.07918",
+    "source": "arxiv",
+    "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+    "url": "https://arxiv.org/abs/2612.07918",
+    "authors_or_owner": "Aarush Umap, Bharath Hariharan",
+    "summary": "Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity. As such these methods underperform when scenes rapidly change in the face of sudden camera motion, motion blur, or occlusion. In this paper, we introduce a simple pipeline for object tracking that builds cheap, long-term memory by way of language that we name Tracking-by-text. By supplementing the appearance signals from base trackers with textual memory, we improve the ability to recover object tracks lost in complex egocentric scenes. Our pipeline is training-free, building on base trackers and acting only when they lose track. We show that this joint tracking improves performance by nearly 7 points in tracking success.",
+    "tl_dr": "we introduce a simple pipeline for object tracking that builds cheap, long-term memory by way of language that we name Tracking-by-text.",
+    "primary_category": "agentic_systems",
+    "category_badge": "🤖 Agents & Systems",
+    "tags": [
+      "cs.CV"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.9,
+    "metadata": {
+      "arxiv_id": "2612.07918",
+      "pdf_url": "https://arxiv.org/pdf/2612.07918v1",
+      "updated_date": "2026-12-04T18:20:17Z",
+      "all_categories": [
+        "cs.CV"
+      ],
+      "author_count": 2
+    }
+  },
+  {
+    "id": "arxiv:2612.07906",
+    "source": "arxiv",
+    "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+    "url": "https://arxiv.org/abs/2612.07906",
+    "authors_or_owner": "Ziheng Xu, Huaidong Zhang",
+    "summary": "Long-horizon robotic manipulation requires consistent event intent across action chunks and control that responds to changes in execution tempo. Semantic events and action chunks operate at different timescales: one event can span multiple chunks, while the response to recent commands varies with interaction state. We introduce TempoLAM, an event-guided manipulation framework that combines stable event content with adaptive temporal conditioning. A causal Event Content Encoder (ECE) uses current observations, the instruction, and past-event memory to encode and hold the active event. A learned boundary head determines when to update this code and its memory. An Adaptive Temporal Mapper (ATM) summarizes timestamped visual changes and past commands to form an event-conditioned description of recent motion. The persistent event code and updated tempo context guide a pretrained vision-language-action policy through lightweight additive residuals. Experiments on RoboCasa365 and RoboDojo show improved task performance, event-semantic accuracy, and robustness to changes in execution tempo, while real-robot experiments further demonstrate gains over the baseline.",
+    "tl_dr": "We introduce TempoLAM, an event-guided manipulation framework that combines stable event content with adaptive temporal conditioning.",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.RO"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.9,
+    "metadata": {
+      "arxiv_id": "2612.07906",
+      "pdf_url": "https://arxiv.org/pdf/2612.07906v1",
+      "updated_date": "2026-12-04T18:10:48Z",
+      "all_categories": [
+        "cs.RO"
+      ],
+      "author_count": 2
+    }
+  },
+  {
     "id": "arxiv:2611.17280",
     "source": "arxiv",
     "title": "Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM Outputs",
@@ -19651,6 +20557,76 @@
     }
   },
   {
+    "id": "arxiv:2612.07896",
+    "source": "arxiv",
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "url": "https://arxiv.org/abs/2612.07896",
+    "authors_or_owner": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+    "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",
+    "tl_dr": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive...",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "q-bio.BM",
+      "q-bio.QM"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.7,
+    "metadata": {
+      "arxiv_id": "2612.07896",
+      "pdf_url": "https://arxiv.org/pdf/2612.07896v1",
+      "updated_date": "2026-12-04T18:02:32Z",
+      "all_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "q-bio.BM",
+        "q-bio.QM"
+      ],
+      "author_count": 3
+    }
+  },
+  {
+    "id": "arxiv:2612.07877",
+    "source": "arxiv",
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "url": "https://arxiv.org/abs/2612.07877",
+    "authors_or_owner": "Tillmann Ohm",
+    "summary": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material. Embedding computation, clustering, and dimensionality reduction can be performed locally or imported as existing vector data and analytical results, allowing the workflow to be entered at different stages of a research project. A hosted Model Zoo provides a growing selection of text, image, video, audio, and multimodal embedding models for download and local execution, while flexible import options support a wide range of vector data formats. EIDORA records model information, computational methods, and parameters to support documentation and reproducibility, while integrated tools produce publication-ready figures and animations from saved analytical views.",
+    "tl_dr": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations.",
+    "primary_category": "vision_multimodal",
+    "category_badge": "👁️ Vision & Multimodal",
+    "tags": [
+      "cs.HC",
+      "cs.DL",
+      "cs.LG"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.7,
+    "metadata": {
+      "arxiv_id": "2612.07877",
+      "pdf_url": "https://arxiv.org/pdf/2612.07877v1",
+      "updated_date": "2026-12-04T17:51:57Z",
+      "all_categories": [
+        "cs.HC",
+        "cs.DL",
+        "cs.LG"
+      ],
+      "author_count": 1
+    }
+  },
+  {
     "id": "arxiv:2611.17321",
     "source": "arxiv",
     "title": "BrickFlow: Connectivity-Guided Brick Reconstruction",
@@ -20496,6 +21472,37 @@
     }
   },
   {
+    "id": "arxiv:2612.07950",
+    "source": "arxiv",
+    "title": "Manifold-Weighted Neural Networks",
+    "url": "https://arxiv.org/abs/2612.07950",
+    "authors_or_owner": "Junyu Ren, Lek-Heng Lim",
+    "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
+    "tl_dr": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds.",
+    "primary_category": "reinforcement_learning",
+    "category_badge": "🎯 RL & Optimization",
+    "tags": [
+      "cs.LG",
+      "cs.NE"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.6,
+    "metadata": {
+      "arxiv_id": "2612.07950",
+      "pdf_url": "https://arxiv.org/pdf/2612.07950v1",
+      "updated_date": "2026-12-04T18:44:29Z",
+      "all_categories": [
+        "cs.LG",
+        "cs.NE"
+      ],
+      "author_count": 2
+    }
+  },
+  {
     "id": "arxiv:2611.17228",
     "source": "arxiv",
     "title": "Linear Regression with Self-Selection Bias in Polynomial Time",
@@ -20869,6 +21876,68 @@
       "all_categories": [
         "cs.LG",
         "math.PR"
+      ],
+      "author_count": 1
+    }
+  },
+  {
+    "id": "arxiv:2612.07921",
+    "source": "arxiv",
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "url": "https://arxiv.org/abs/2612.07921",
+    "authors_or_owner": "Amartya Hatua",
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflicts with the edited direction: direction-following accuracy falls to 0\\%, input-following reaches 100\\%, and the direction-following index is $-1.0$ for all three models. Ablation experiments further show that removing the edited direction does not affect reporting accuracy, indicating that the learned verbalization channel is non-causal. Llama-3.1-8B additionally collapses held-out concepts onto nearby trained concepts, suggesting generalization through representational similarity rather than semantic content. In contrast, a safety-oriented prompt-injection experiment with semantically varied training examples produces direction-following behavior on held-out phrasings, with particularly strong causal evidence in Llama-3.1-8B. These results show that high verbalization accuracy alone is insufficient evidence of introspection. We argue that \\emph{decorrelated interventions and causal ablations are necessary tests for faithful internal-state verbalization}.",
+    "tl_dr": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained ...",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.4,
+    "metadata": {
+      "arxiv_id": "2612.07921",
+      "pdf_url": "https://arxiv.org/pdf/2612.07921v1",
+      "updated_date": "2026-12-04T18:24:57Z",
+      "all_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "author_count": 1
+    }
+  },
+  {
+    "id": "arxiv:2612.07880",
+    "source": "arxiv",
+    "title": "Transporting Causal Effects across Domains under Markov Equivalence",
+    "url": "https://arxiv.org/abs/2612.07880",
+    "authors_or_owner": "Kai Z. Teh",
+    "summary": "Applications often need a treatment's effect in a population with no data of its own, such as a new hospital or country, so the effect must be borrowed from related populations. We study when a conditional causal effect in such a target domain can be computed from several source domains, when the domains differ in the mechanisms of known variables and the shared causal graph is known only up to a maximally oriented partially directed acyclic graph (MPDAG), as learned from data and background knowledge. We first show which edge orientations the sources reveal through comparisons between pairs of them, and give an algorithm that recovers the resulting MPDAG with fewer comparisons. For any MPDAG, we then give necessary and sufficient conditions for the effect to be transportable, which can be tested without enumerating all the graphs represented by the MPDAG. When the effect is not transportable, a procedure returns exactly the set of target effects consistent with the sources.",
+    "tl_dr": "Applications often need a treatment's effect in a population with no data of its own, such as a new hospital or country, so the effect must be borrowed from rel...",
+    "primary_category": "llm_reasoning",
+    "category_badge": "🧠 LLMs & Reasoning",
+    "tags": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "stars": null,
+    "forks": null,
+    "language": null,
+    "published_date": "2026-12-04",
+    "discovered_date": "2026-12-07",
+    "score": 7.4,
+    "metadata": {
+      "arxiv_id": "2612.07880",
+      "pdf_url": "https://arxiv.org/pdf/2612.07880v1",
+      "updated_date": "2026-12-04T17:53:22Z",
+      "all_categories": [
+        "stat.ME",
+        "stat.ML"
       ],
       "author_count": 1
     }

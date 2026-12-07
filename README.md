@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-06` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-07` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 317.3k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 268.6k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 217.4k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.3k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 317.9k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 268.9k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 217.8k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.4k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.3k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)** | 🤖 Agents & Systems | `⚡ 9.2` | We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the infere... |
-| **07** | `📄 Paper` | **[ControlEarth: Controllable Ultra-High-Resolution Image Generat...](https://arxiv.org/abs/2612.06315)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivatin... |
-| **08** | `📄 Paper` | **[RoboLINE: Learning Interaction-Aware Navigation from Egocentri...](https://arxiv.org/abs/2612.06297)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We present RoboLINE, the first multimodal framework for learning this task. |
-| **09** | `📄 Paper` | **[FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285)** | 🤖 Agents & Systems | `⚡ 9.2` | Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy whil... |
-| **10** | `📄 Paper` | **[Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276)** | ⚡ Dev Tools & Infra | `⚡ 9.2` | We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer... |
+| **06** | `📄 Paper` | **[PIVOT: A Unified Agentic Framework for Streaming Long-Video Un...](https://arxiv.org/abs/2612.07981)** | 👁️ Vision & Multimodal | `⚡ 9.6` | we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline vid... |
+| **07** | `📄 Paper` | **[An Ontology-Guided Chest CT Foundation Model with Large-Scale ...](https://arxiv.org/abs/2612.07933)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge... |
+| **08** | `📄 Paper` | **[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)** | 👁️ Vision & Multimodal | `⚡ 9.6` | we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. |
+| **09** | `📄 Paper` | **[StereoViT: Stereo Vision Transformer for Robust Robot Manipula...](https://arxiv.org/abs/2612.07985)** | 👁️ Vision & Multimodal | `⚡ 9.5` | we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo fea... |
+| **10** | `📄 Paper` | **[PathoVERA: Learning and Using Visual Evidence for Generalizabl...](https://arxiv.org/abs/2612.07869)** | 👁️ Vision & Multimodal | `⚡ 9.2` | we introduce perception-based reinforcement learning with pathology-specific rewards that also shape how the model reasons abou... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
