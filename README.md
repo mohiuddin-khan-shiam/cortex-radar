@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-08` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-09` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 319.0k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 269.2k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 218.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.6k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 319.9k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 269.6k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 218.6k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.7k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.4k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[Code Any Shape: Feedforward 3D Program Generation from a Singl...](https://arxiv.org/abs/2612.11712)** | 👁️ Vision & Multimodal | `⚡ 9.6` | we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3... |
-| **07** | `📄 Paper` | **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Prox...](https://arxiv.org/abs/2612.11702)** | 👁️ Vision & Multimodal | `⚡ 9.6` | we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. |
-| **08** | `📄 Paper` | **[LoopViM: Looped Visual Memory Transformer](https://arxiv.org/abs/2612.11715)** | 🧠 LLMs & Reasoning | `⚡ 9.2` | Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and qua... |
-| **09** | `📄 Paper` | **[Imitation Imports a Teacher's Mistakes; Selection Entrenches t...](https://arxiv.org/abs/2612.11691)** | 🧠 LLMs & Reasoning | `⚡ 9.1` | When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks lik... |
-| **10** | `📄 Paper` | **[Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improv... |
+| **06** | `📄 Paper` | **[FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensin...](https://arxiv.org/abs/2612.13625)** | 🧠 LLMs & Reasoning | `⚡ 9.8` | we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comp... |
+| **07** | `📄 Paper` | **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple ...](https://arxiv.org/abs/2612.13699)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). |
+| **08** | `📄 Paper` | **[GeoCompass: A Camera-Aware Geometric VLM for Spatial Perceptio...](https://arxiv.org/abs/2612.13697)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on sc... |
+| **09** | `📄 Paper` | **[EventPilot: Event Cameras for Dynamic Driving Reasoning and Pl...](https://arxiv.org/abs/2612.13599)** | 🤖 Agents & Systems | `⚡ 9.6` | We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physic... |
+| **10** | `📄 Paper` | **[Program2Video: Visual Programs as a Unified Vocabulary for Con...](https://arxiv.org/abs/2612.13678)** | 👁️ Vision & Multimodal | `⚡ 9.3` | We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), fr... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
