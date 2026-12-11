@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-09` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-11` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 319.9k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 269.6k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 218.6k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.7k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.4k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensin...](https://arxiv.org/abs/2612.13625)** | 🧠 LLMs & Reasoning | `⚡ 9.8` | we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comp... |
-| **07** | `📄 Paper` | **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple ...](https://arxiv.org/abs/2612.13699)** | 👁️ Vision & Multimodal | `⚡ 9.6` | We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). |
-| **08** | `📄 Paper` | **[GeoCompass: A Camera-Aware Geometric VLM for Spatial Perceptio...](https://arxiv.org/abs/2612.13697)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on sc... |
-| **09** | `📄 Paper` | **[EventPilot: Event Cameras for Dynamic Driving Reasoning and Pl...](https://arxiv.org/abs/2612.13599)** | 🤖 Agents & Systems | `⚡ 9.6` | We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physic... |
-| **10** | `📄 Paper` | **[Program2Video: Visual Programs as a Unified Vocabulary for Con...](https://arxiv.org/abs/2612.13678)** | 👁️ Vision & Multimodal | `⚡ 9.3` | We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), fr... |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 321.2k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 270.6k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 219.4k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 🤖 Agents & Systems | `⭐ 209.1k` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| **05** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 189.9k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **06** | `📄 Paper` | **[Code as Pixels: Language Model Programs for Better Image Diffu...](https://arxiv.org/abs/2612.17346)** | 👁️ Vision & Multimodal | `⚡ 9.8` | Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. |
+| **07** | `📄 Paper` | **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimod...](https://arxiv.org/abs/2612.17347)** | 👁️ Vision & Multimodal | `⚡ 9.6` | we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. |
+| **08** | `📄 Paper` | **[VOLT: 3D Medical Foundation Model for Volumetric Latent Tokeni...](https://arxiv.org/abs/2612.17316)** | 👁️ Vision & Multimodal | `⚡ 9.2` | we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretrainin... |
+| **09** | `📄 Paper` | **[SoPhy: Physically Plausible Video Generation via Self-Distilla...](https://arxiv.org/abs/2612.17344)** | 👁️ Vision & Multimodal | `⚡ 9.1` | we introduce SoPhy, a method for improving physical plausibility with self-distillation. |
+| **10** | `📄 Paper` | **[Learning Acoustic Scene Decomposition](https://arxiv.org/abs/2612.17263)** | 🎙️ Audio & Speech | `⚡ 9.1` | We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each so... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
