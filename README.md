@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-14` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-15` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 322.8k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 272.1k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 220.3k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 🤖 Agents & Systems | `⭐ 213.0k` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| **05** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 190.2k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| **06** | `📄 Paper` | **[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generat...](https://arxiv.org/abs/2612.18943)** | 👁️ Vision & Multimodal | `⚡ 9.8` | Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. |
-| **07** | `📄 Paper` | **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-gui... |
-| **08** | `📄 Paper` | **[Visual Thought Action Model: Grounding Video Foundation Models...](https://arxiv.org/abs/2612.19032)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly ... |
-| **09** | `📄 Paper` | **[A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Econ...](https://arxiv.org/abs/2612.19026)** | 🤖 Agents & Systems | `⚡ 8.9` | we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate ma... |
-| **10** | `📄 Paper` | **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)** | 🤖 Agents & Systems | `⚡ 8.8` | We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 323.4k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 272.9k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 220.7k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 🤖 Agents & Systems | `⭐ 213.8k` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| **05** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 190.3k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **06** | `📄 Paper` | **[Scaling Native Robot Control in Foundation Models from Pre-Tra...](https://arxiv.org/abs/2612.22941)** | 🧠 LLMs & Reasoning | `⚡ 9.7` | Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RU... |
+| **07** | `📄 Paper` | **[GenMap: Scaling Feed-Forward 3D Reconstruction with Video Gene...](https://arxiv.org/abs/2612.22925)** | 👁️ Vision & Multimodal | `⚡ 9.5` | Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). |
+| **08** | `📄 Paper` | **[PRIORA: Integrating Multimodal Reasoning and Learned Action Pr...](https://arxiv.org/abs/2612.22936)** | 🧠 LLMs & Reasoning | `⚡ 9.1` | We introduce PRIORA, a RUA harness built around an MLLM. |
+| **09** | `📄 Paper` | **[Provenance Tracing for World Models: Was This Agent Trained in...](https://arxiv.org/abs/2612.22953)** | 🤖 Agents & Systems | `⚡ 9.0` | We propose DreamPrint, the first method to trace agents to the world model they were trained in. |
+| **10** | `📄 Paper` | **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
