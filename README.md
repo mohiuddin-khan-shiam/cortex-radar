@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-17` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-18` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 324.1k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 273.7k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 221.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 🤖 Agents & Systems | `⭐ 214.9k` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| **05** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 190.4k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| **06** | `📄 Paper` | **[Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent ...](https://arxiv.org/abs/2612.27098)** | 🧠 LLMs & Reasoning | `⚡ 9.8` | we introduce Skydive Duo, a differentiable latent harness. |
-| **07** | `📄 Paper` | **[Mind and Hand: Unifying Visual Imagination and Tool Use for Vi...](https://arxiv.org/abs/2612.27115)** | 🧠 LLMs & Reasoning | `⚡ 9.3` | We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. |
-| **08** | `📄 Paper` | **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diff...](https://arxiv.org/abs/2612.27231)** | 👁️ Vision & Multimodal | `⚡ 9.2` | The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruct... |
-| **09** | `📄 Paper` | **[Causal Parallel Decoding Distillation for Few-Step Autoregress...](https://arxiv.org/abs/2612.27215)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned o... |
-| **10** | `📄 Paper` | **[Focused Diffusion: Improving Diffusion Vision-Language Models ...](https://arxiv.org/abs/2612.27166)** | 👁️ Vision & Multimodal | `⚡ 9.2` | we propose Focused Diffusion (FoDi), an approach that shifts the masking during training towards multimodally important tokens. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 324.5k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 274.0k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 221.5k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 🤖 Agents & Systems | `⭐ 215.6k` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| **05** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 190.6k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **06** | `📄 Paper` | **[FrontierCutBench: Benchmarking AI Agents for Professional Vide...](https://arxiv.org/abs/2612.29424)** | 👁️ Vision & Multimodal | `⚡ 9.6` | Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke co... |
+| **07** | `📄 Paper` | **[CrowdDirector: Controllable Multi-Human Motion Generation via ...](https://arxiv.org/abs/2612.29413)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | We introduce CrowdDirector, a hierarchical generative framework that separates global social coordination from local body motion. |
+| **08** | `📄 Paper` | **[DriveMirror: Benchmarking Executable Driving Scene Constructio...](https://arxiv.org/abs/2612.29442)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visua... |
+| **09** | `📄 Paper` | **[AMoMo: The Future as a Query for World Motion Models](https://arxiv.org/abs/2612.29449)** | 👁️ Vision & Multimodal | `⚡ 9.1` | We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion... |
+| **10** | `📄 Paper` | **[OctoPhys: Orthogonal Disentanglement of Concurrent Events for ...](https://arxiv.org/abs/2612.29445)** | 👁️ Vision & Multimodal | `⚡ 8.9` | Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynam... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
