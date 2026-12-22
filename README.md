@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-21` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-22` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 325.9k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 275.0k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 222.5k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 190.9k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 326.5k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 275.3k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 222.9k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 191.0k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.7k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[Spatial Intelligence: Foundations, Architectures, Methodologie...](https://arxiv.org/abs/2612.31362)** | 🧠 LLMs & Reasoning | `⚡ 9.8` | The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environ... |
-| **07** | `📄 Paper` | **[Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359)** | 🎯 RL & Optimization | `⚡ 9.2` | We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. |
-| **08** | `📄 Paper` | **[FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316)** | 🌐 Open Models & Data | `⚡ 9.2` | Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. |
-| **09** | `📄 Paper` | **[Decentralized Agent Swarms: How Do Agents Communicate and Coor...](https://arxiv.org/abs/2612.31265)** | 🤖 Agents & Systems | `⚡ 9.2` | Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collabor... |
-| **10** | `📄 Paper` | **[PrimePCB: Can Autonomous Agents Achieve Physical Design Closur...](https://arxiv.org/abs/2612.31262)** | 🤖 Agents & Systems | `⚡ 9.2` | While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an unc... |
+| **06** | `📄 Paper` | **[Pairwise-Guided Image Stylization with Dual-Path Pairwise Guid...](https://arxiv.org/abs/2612.35264)** | 👁️ Vision & Multimodal | `⚡ 9.8` | We present PairStyle, a style-specialized quadruplet framework that instead learns the transformation from a before-after exemp... |
+| **07** | `📄 Paper` | **[EVERA: Data-Free Self-Evolution of Unified Multimodal Models t...](https://arxiv.org/abs/2612.35248)** | 👁️ Vision & Multimodal | `⚡ 9.2` | We introduce EVERA, a data-free self-evolution framework driven by externally verified experience. |
+| **08** | `📄 Paper` | **[Vision Fluxer with Dynamic Global Receptive Field](https://arxiv.org/abs/2612.35230)** | 👁️ Vision & Multimodal | `⚡ 9.0` | A token mixer should provide a global receptive field and input-dependent mixing at tractable cost: convolution, with its local... |
+| **09** | `📄 Paper` | **[CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operat...](https://arxiv.org/abs/2612.35297)** | 🌐 Open Models & Data | `⚡ 8.9` | AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. |
+| **10** | `📄 Paper` | **[Autonomous Agentic Learning of Manipulation Skills from a Sing...](https://arxiv.org/abs/2612.35284)** | 🤖 Agents & Systems | `⚡ 8.9` | Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code an... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
