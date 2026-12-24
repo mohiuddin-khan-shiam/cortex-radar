@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-23` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-24` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 327.1k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 275.6k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 223.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 191.1k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 327.6k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 275.8k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 223.6k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 191.2k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.7k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[Nested-MoE: Learning a Model Family Across Memory Budgets from...](https://arxiv.org/abs/2612.37744)** | 🧠 LLMs & Reasoning | `⚡ 9.6` | We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact... |
-| **07** | `📄 Paper` | **[OTLA: Weighted Layer Alignment via Optimal Transport for Model...](https://arxiv.org/abs/2612.37670)** | 🧠 LLMs & Reasoning | `⚡ 9.2` | we propose Optimal Transport Layer Alignment (OTLA), a training-free method that casts layer correspondence estimation as a rel... |
-| **08** | `📄 Paper` | **[VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/abs/2612.37737)** | 👁️ Vision & Multimodal | `⚡ 8.9` | Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or... |
-| **09** | `📄 Paper` | **[PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. |
-| **10** | `📄 Paper` | **[Trust, but Countersign: Building the Laboratory Around Patholo...](https://arxiv.org/abs/2612.37636)** | 🤖 Agents & Systems | `⚡ 8.9` | When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. |
+| **06** | `📄 Paper` | **[The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739)** | 🎯 RL & Optimization | `⚡ 9.2` | We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. |
+| **07** | `📄 Paper` | **[Code2Object : Benchmarking and Harnessing Agentic 3D Code Gene...](https://arxiv.org/abs/2612.39734)** | 🤖 Agents & Systems | `⚡ 9.2` | we introduce Code2Object across three core contributions. |
+| **08** | `📄 Paper` | **[EditRL: Adapting Coding Agents to Proprietary Code with Static...](https://arxiv.org/abs/2612.39703)** | 🎯 RL & Optimization | `⚡ 9.0` | We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent s... |
+| **09** | `📄 Paper` | **[Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676)** | 🧠 LLMs & Reasoning | `⚡ 9.0` | Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. |
+| **10** | `📄 Paper` | **[SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765)** | 👁️ Vision & Multimodal | `⚡ 8.9` | We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
