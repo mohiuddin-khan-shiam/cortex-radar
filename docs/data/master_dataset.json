@@ -16,15 +16,15 @@
       "claude-code",
       "developer-tools"
     ],
-    "stars": 329927,
-    "forks": 48074,
+    "stars": 330277,
+    "forks": 48106,
     "language": "JavaScript",
     "published_date": "2026-01-18",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-23",
-      "open_issues": 289,
+      "open_issues": 294,
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -55,15 +55,15 @@
       "anthropic",
       "chatgpt"
     ],
-    "stars": 276523,
-    "forks": 63522,
+    "stars": 276637,
+    "forks": 63561,
     "language": "Python",
     "published_date": "2025-07-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 59309,
+      "open_issues": 59400,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -99,15 +99,15 @@
       "ai-scraping",
       "ai-search"
     ],
-    "stars": 224398,
-    "forks": 11708,
+    "stars": 224542,
+    "forks": 11720,
     "language": "TypeScript",
     "published_date": "2024-04-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1175,
+      "open_issues": 1186,
       "license": "AGPL-3.0",
       "topics": [
         "ai",
@@ -149,15 +149,15 @@
       "artificial-intelligence",
       "autonomous-agents"
     ],
-    "stars": 188753,
-    "forks": 45750,
+    "stars": 188765,
+    "forks": 45754,
     "language": "Python",
     "published_date": "2023-03-16",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 751,
+      "open_issues": 759,
       "license": "NOASSERTION",
       "topics": [
         "agentic-ai",
@@ -200,15 +200,15 @@
       "go",
       "golang"
     ],
-    "stars": 191555,
-    "forks": 19921,
+    "stars": 191599,
+    "forks": 19935,
     "language": "Go",
     "published_date": "2023-06-26",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 5372,
+      "open_issues": 5392,
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -245,8 +245,8 @@
       "chatgpt",
       "chatgpt-prompts"
     ],
-    "stars": 181638,
-    "forks": 22959,
+    "stars": 181661,
+    "forks": 22965,
     "language": "MDX",
     "published_date": "2022-12-05",
     "discovered_date": "2026-11-13",
@@ -294,15 +294,15 @@
       "gemma",
       "glm"
     ],
-    "stars": 170382,
-    "forks": 35619,
+    "stars": 170411,
+    "forks": 35627,
     "language": "Python",
     "published_date": "2018-10-29",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 1266,
+      "open_issues": 1282,
       "license": "Apache-2.0",
       "topics": [
         "audio",
@@ -344,15 +344,15 @@
       "agentic-workflow",
       "ai"
     ],
-    "stars": 163786,
-    "forks": 25996,
+    "stars": 163814,
+    "forks": 26009,
     "language": "Python",
     "published_date": "2023-04-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1749,
+      "open_issues": 1767,
       "license": "NOASSERTION",
       "topics": [
         "agent",
@@ -393,15 +393,15 @@
       "llm-webui",
       "llms"
     ],
-    "stars": 162212,
-    "forks": 23486,
+    "stars": 162239,
+    "forks": 23501,
     "language": "Svelte",
     "published_date": "2023-10-06",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 297,
+      "open_issues": 303,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -439,7 +439,7 @@
       "anthropic",
       "chatgpt"
     ],
-    "stars": 151230,
+    "stars": 151248,
     "forks": 25400,
     "language": "Python",
     "published_date": "2022-10-17",
@@ -447,7 +447,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 882,
+      "open_issues": 883,
       "license": "MIT",
       "topics": [
         "agents",
@@ -490,15 +490,15 @@
       "claude-code",
       "code-analysis"
     ],
-    "stars": 165362,
-    "forks": 15995,
+    "stars": 165514,
+    "forks": 16013,
     "language": "Python",
     "published_date": "2026-04-03",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 2081,
+      "pushed_at": "2026-12-27",
+      "open_issues": 2085,
       "license": "Apache-2.0",
       "topics": [
         "ai-agents",
@@ -541,15 +541,15 @@
       "instagram-reels",
       "llm"
     ],
-    "stars": 150983,
-    "forks": 24415,
+    "stars": 151044,
+    "forks": 24427,
     "language": "Python",
     "published_date": "2024-03-11",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 114,
+      "open_issues": 115,
       "license": "MIT",
       "topics": [
         "ai-video-generator",
@@ -586,15 +586,15 @@
       "browser-automation",
       "browser-use"
     ],
-    "stars": 124456,
-    "forks": 13997,
+    "stars": 124495,
+    "forks": 14001,
     "language": "Python",
     "published_date": "2024-10-31",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 535,
+      "open_issues": 541,
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -635,15 +635,15 @@
       "claude",
       "claude-code"
     ],
-    "stars": 128942,
-    "forks": 7552,
+    "stars": 129032,
+    "forks": 7550,
     "language": "Go",
     "published_date": "2026-04-04",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-23",
-      "open_issues": 214,
+      "open_issues": 216,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -676,15 +676,15 @@
       "agentic-ai",
       "ai-agents"
     ],
-    "stars": 124646,
-    "forks": 20808,
+    "stars": 124744,
+    "forks": 20816,
     "language": "TypeScript",
     "published_date": "2026-03-02",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 7003,
+      "open_issues": 7039,
       "license": "MIT",
       "topics": [
         "acpx",
@@ -727,15 +727,15 @@
       "deep-learning",
       "finetuning"
     ],
-    "stars": 110411,
-    "forks": 17084,
+    "stars": 110587,
+    "forks": 17109,
     "language": "Jupyter Notebook",
     "published_date": "2023-07-23",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-17",
-      "open_issues": 16,
+      "pushed_at": "2026-12-27",
+      "open_issues": 21,
       "license": "NOASSERTION",
       "topics": [
         "ai",
@@ -777,15 +777,15 @@
       "deepseek",
       "deepseek-v3"
     ],
-    "stars": 99674,
-    "forks": 26879,
+    "stars": 99703,
+    "forks": 26899,
     "language": "Python",
     "published_date": "2023-02-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 14469,
+      "open_issues": 14529,
       "license": "Apache-2.0",
       "topics": [
         "amd",
@@ -828,15 +828,15 @@
       "claude-code",
       "claude-skills"
     ],
-    "stars": 114471,
-    "forks": 7877,
+    "stars": 114608,
+    "forks": 7889,
     "language": "JavaScript",
     "published_date": "2026-04-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 407,
+      "open_issues": 403,
       "license": "Apache-2.0",
       "topics": [
         "agent-skills",
@@ -879,15 +879,15 @@
       "claude-ai",
       "cli"
     ],
-    "stars": 96458,
-    "forks": 12992,
+    "stars": 96495,
+    "forks": 13001,
     "language": "TypeScript",
     "published_date": "2024-03-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1523,
+      "open_issues": 1524,
       "license": "MIT",
       "topics": [
         "agent",
@@ -919,15 +919,15 @@
       "crawler",
       "data-extraction"
     ],
-    "stars": 89472,
-    "forks": 9409,
+    "stars": 89487,
+    "forks": 9412,
     "language": "Python",
     "published_date": "2024-05-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 465,
+      "open_issues": 469,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -1000,15 +1000,15 @@
       "claude-code",
       "cli"
     ],
-    "stars": 91295,
-    "forks": 5937,
+    "stars": 91351,
+    "forks": 5943,
     "language": "Rust",
     "published_date": "2026-01-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 1800,
+      "open_issues": 1803,
       "license": "Apache-2.0",
       "topics": [
         "agentic-coding",
@@ -1044,15 +1044,15 @@
       "agentic-workflow",
       "ai"
     ],
-    "stars": 86818,
-    "forks": 12400,
+    "stars": 86834,
+    "forks": 12414,
     "language": "Python",
     "published_date": "2025-05-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1219,
+      "open_issues": 1226,
       "license": "MIT",
       "topics": [
         "agent",
@@ -1093,15 +1093,15 @@
       "claude-code",
       "compression"
     ],
-    "stars": 82646,
-    "forks": 6576,
+    "stars": 82662,
+    "forks": 6579,
     "language": "Python",
     "published_date": "2026-01-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 435,
+      "open_issues": 436,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1144,15 +1144,15 @@
       "deepseek",
       "fine-tuning"
     ],
-    "stars": 85382,
-    "forks": 8019,
+    "stars": 85434,
+    "forks": 8025,
     "language": "Python",
     "published_date": "2023-11-29",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1165,
+      "open_issues": 1142,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1195,8 +1195,8 @@
       "ai-engineering",
       "computer-vision"
     ],
-    "stars": 84350,
-    "forks": 15259,
+    "stars": 84384,
+    "forks": 15265,
     "language": "Python",
     "published_date": "2026-03-18",
     "discovered_date": "2026-11-13",
@@ -1246,15 +1246,15 @@
       "fine-tuning",
       "gemma"
     ],
-    "stars": 76716,
-    "forks": 9493,
+    "stars": 76724,
+    "forks": 9494,
     "language": "Python",
     "published_date": "2023-05-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 1382,
+      "open_issues": 1390,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1297,15 +1297,15 @@
       "developer-tools",
       "dsh"
     ],
-    "stars": 102258,
-    "forks": 3007,
+    "stars": 102405,
+    "forks": 3010,
     "language": "JavaScript",
     "published_date": "2026-09-24",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 30,
+      "open_issues": 29,
       "license": "NOASSERTION",
       "topics": [
         "ai-agents",
@@ -1348,15 +1348,15 @@
       "llm",
       "quant"
     ],
-    "stars": 78836,
-    "forks": 60433,
+    "stars": 78870,
+    "forks": 60437,
     "language": "Python",
     "published_date": "2026-01-10",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 52,
+      "open_issues": 49,
       "license": "MIT",
       "topics": [
         "a-stock",
@@ -1445,15 +1445,15 @@
       "large-language-models",
       "multiagent"
     ],
-    "stars": 157539,
-    "forks": 10551,
+    "stars": 157550,
+    "forks": 10555,
     "language": "Python",
     "published_date": "2023-02-08",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1599,
+      "open_issues": 1601,
       "license": "MIT",
       "topics": [
         "agents",
@@ -1482,15 +1482,15 @@
       "distributed",
       "hyperparameter-optimization"
     ],
-    "stars": 44653,
-    "forks": 8481,
+    "stars": 44659,
+    "forks": 8482,
     "language": "Python",
     "published_date": "2016-10-25",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 4009,
+      "pushed_at": "2026-12-27",
+      "open_issues": 4017,
       "license": "Apache-2.0",
       "topics": [
         "data-science",
@@ -1533,15 +1533,15 @@
       "graphrag",
       "knowledge-graph"
     ],
-    "stars": 41334,
-    "forks": 5998,
+    "stars": 41339,
+    "forks": 6002,
     "language": "Python",
     "published_date": "2024-10-02",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 402,
+      "open_issues": 422,
       "license": "MIT",
       "topics": [
         "docling",
@@ -1575,7 +1575,7 @@
       "gemini-flash",
       "gemini-pro"
     ],
-    "stars": 39794,
+    "stars": 39804,
     "forks": 2814,
     "language": "Python",
     "published_date": "2025-07-08",
@@ -1583,7 +1583,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-23",
-      "open_issues": 194,
+      "open_issues": 195,
       "license": "Apache-2.0",
       "topics": [
         "gemini",
@@ -1617,7 +1617,7 @@
       "gateway",
       "langchain"
     ],
-    "stars": 39094,
+    "stars": 39109,
     "forks": 4533,
     "language": "TypeScript",
     "published_date": "2023-05-18",
@@ -1625,7 +1625,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1479,
+      "open_issues": 1478,
       "license": "NOASSERTION",
       "topics": [
         "ai-gateway",
@@ -1668,15 +1668,15 @@
       "llm",
       "llm-agent"
     ],
-    "stars": 38066,
-    "forks": 4132,
+    "stars": 38080,
+    "forks": 4136,
     "language": "Python",
     "published_date": "2024-01-12",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 977,
+      "open_issues": 991,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1711,15 +1711,15 @@
       "agents",
       "ai"
     ],
-    "stars": 27331,
-    "forks": 3664,
+    "stars": 27334,
+    "forks": 3667,
     "language": "Python",
     "published_date": "2019-11-14",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 252,
+      "open_issues": 256,
       "license": "Apache-2.0",
       "topics": [
         "agent-framework",
@@ -1762,15 +1762,15 @@
       "data-science",
       "deep-learning"
     ],
-    "stars": 22748,
-    "forks": 5918,
+    "stars": 22763,
+    "forks": 5920,
     "language": "Jupyter Notebook",
     "published_date": "2018-05-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-24",
-      "open_issues": 0,
+      "open_issues": 1,
       "license": "MIT",
       "topics": [
         "algorithmic-trading",
@@ -1818,8 +1818,8 @@
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 2,
+      "pushed_at": "2026-12-27",
+      "open_issues": 1,
       "license": "CC-BY-SA-4.0",
       "topics": [
         "ai",
@@ -1856,15 +1856,15 @@
       "model-para",
       "transformers"
     ],
-    "stars": 18896,
-    "forks": 4923,
+    "stars": 18900,
+    "forks": 4924,
     "language": "Python",
     "published_date": "2019-03-21",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 2579,
+      "open_issues": 2584,
       "license": "NOASSERTION",
       "topics": [
         "distributed-training",
@@ -1897,14 +1897,14 @@
       "cooperative-ai"
     ],
     "stars": 18167,
-    "forks": 2193,
+    "forks": 2195,
     "language": "Python",
     "published_date": "2023-03-17",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-21",
-      "open_issues": 769,
+      "open_issues": 770,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1974,15 +1974,15 @@
       "embeddings",
       "information-retrieval"
     ],
-    "stars": 13894,
-    "forks": 1203,
+    "stars": 13903,
+    "forks": 1206,
     "language": "Python",
     "published_date": "2020-08-09",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 29,
+      "open_issues": 35,
       "license": "Apache-2.0",
       "topics": [
         "agents",
@@ -2025,15 +2025,15 @@
       "machine-learning",
       "ml"
     ],
-    "stars": 200362,
-    "forks": 76801,
+    "stars": 200374,
+    "forks": 76810,
     "language": "C++",
     "published_date": "2015-11-07",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 3636,
+      "open_issues": 3652,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -2064,15 +2064,15 @@
       "machine-learning",
       "neural-network"
     ],
-    "stars": 106442,
-    "forks": 30384,
+    "stars": 106460,
+    "forks": 30390,
     "language": "Python",
     "published_date": "2016-08-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 19667,
+      "open_issues": 19661,
       "license": "NOASSERTION",
       "topics": [
         "autograd",
@@ -2103,8 +2103,8 @@
       "machine-learning-algorithms",
       "machinelearning"
     ],
-    "stars": 93050,
-    "forks": 23142,
+    "stars": 93060,
+    "forks": 23147,
     "language": "Jupyter Notebook",
     "published_date": "2021-03-03",
     "discovered_date": "2026-11-13",
@@ -2146,7 +2146,7 @@
       "computational-physics",
       "computer-architecture"
     ],
-    "stars": 85266,
+    "stars": 85272,
     "forks": 11670,
     "language": "Other",
     "published_date": "2016-10-21",
@@ -2246,8 +2246,8 @@
       "ocr",
       "ocr-engine"
     ],
-    "stars": 78117,
-    "forks": 10973,
+    "stars": 78126,
+    "forks": 10978,
     "language": "C++",
     "published_date": "2014-08-12",
     "discovered_date": "2026-11-13",
@@ -2328,15 +2328,15 @@
       "python",
       "statistics"
     ],
-    "stars": 68738,
-    "forks": 27860,
+    "stars": 68758,
+    "forks": 27862,
     "language": "Python",
     "published_date": "2010-08-17",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-24",
-      "open_issues": 2242,
+      "open_issues": 2243,
       "license": "BSD-3-Clause",
       "topics": [
         "data-analysis",
@@ -2364,15 +2364,15 @@
       "machine-learning",
       "neural-networks"
     ],
-    "stars": 64511,
-    "forks": 19819,
+    "stars": 64510,
+    "forks": 19820,
     "language": "Python",
     "published_date": "2015-03-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-23",
-      "open_issues": 499,
+      "open_issues": 501,
       "license": "Apache-2.0",
       "topics": [
         "data-science",
@@ -2403,15 +2403,15 @@
       "instance-segmentation",
       "machine-learning"
     ],
-    "stars": 64564,
-    "forks": 12156,
+    "stars": 64570,
+    "forks": 12161,
     "language": "Python",
     "published_date": "2022-09-11",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 49,
+      "open_issues": 42,
       "license": "AGPL-3.0",
       "topics": [
         "computer-vision",
@@ -2454,15 +2454,15 @@
       "deep-learning",
       "hacktoberfest"
     ],
-    "stars": 52320,
-    "forks": 5058,
+    "stars": 52332,
+    "forks": 5059,
     "language": "Python",
     "published_date": "2022-11-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 111,
+      "pushed_at": "2026-12-27",
+      "open_issues": 121,
       "license": "MIT",
       "topics": [
         "classification",
@@ -2512,7 +2512,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 4178,
+      "open_issues": 4176,
       "license": "MIT",
       "topics": [
         "hacktoberfest",
@@ -2545,8 +2545,8 @@
       "django",
       "dms"
     ],
-    "stars": 49797,
-    "forks": 3601,
+    "stars": 49906,
+    "forks": 3612,
     "language": "Python",
     "published_date": "2022-02-12",
     "discovered_date": "2026-11-13",
@@ -2591,15 +2591,15 @@
       "automation",
       "dag"
     ],
-    "stars": 48095,
-    "forks": 18773,
+    "stars": 48097,
+    "forks": 18775,
     "language": "Python",
     "published_date": "2015-04-13",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 2521,
+      "open_issues": 2535,
       "license": "Apache-2.0",
       "topics": [
         "airflow",
@@ -2642,15 +2642,15 @@
       "deep-learning",
       "developer-tools"
     ],
-    "stars": 47001,
-    "forks": 4518,
+    "stars": 47015,
+    "forks": 4522,
     "language": "Python",
     "published_date": "2019-08-24",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1203,
+      "open_issues": 1204,
       "license": "Apache-2.0",
       "topics": [
         "agents",
@@ -2687,7 +2687,7 @@
       "deploy"
     ],
     "stars": 44431,
-    "forks": 3751,
+    "forks": 3755,
     "language": "Python",
     "published_date": "2018-12-19",
     "discovered_date": "2026-11-13",
@@ -2731,7 +2731,7 @@
       "deep-learning",
       "gpu"
     ],
-    "stars": 43515,
+    "stars": 43518,
     "forks": 5167,
     "language": "Python",
     "published_date": "2020-01-23",
@@ -2739,7 +2739,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1640,
+      "open_issues": 1636,
       "license": "Apache-2.0",
       "topics": [
         "billion-parameters",
@@ -2812,8 +2812,8 @@
       "machine-learning",
       "research"
     ],
-    "stars": 39935,
-    "forks": 8563,
+    "stars": 39940,
+    "forks": 8564,
     "language": "Jupyter Notebook",
     "published_date": "2018-10-04",
     "discovered_date": "2026-11-13",
@@ -2846,7 +2846,7 @@
       "calculator",
       "computer-vision"
     ],
-    "stars": 38360,
+    "stars": 38383,
     "forks": 6305,
     "language": "C++",
     "published_date": "2019-06-13",
@@ -2894,15 +2894,15 @@
       "hnsw",
       "hybrid-search"
     ],
-    "stars": 36193,
+    "stars": 36196,
     "forks": 2975,
     "language": "Rust",
     "published_date": "2020-05-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 975,
+      "pushed_at": "2026-12-27",
+      "open_issues": 979,
       "license": "Apache-2.0",
       "topics": [
         "ai-search",
@@ -2945,8 +2945,8 @@
       "cpp",
       "finance"
     ],
-    "stars": 35127,
-    "forks": 5011,
+    "stars": 35139,
+    "forks": 5018,
     "language": "C++",
     "published_date": "2024-08-29",
     "discovered_date": "2026-11-13",
@@ -2993,14 +2993,14 @@
       "deeplearning",
       "keras"
     ],
-    "stars": 33822,
-    "forks": 3209,
+    "stars": 33821,
+    "forks": 3208,
     "language": "JavaScript",
     "published_date": "2010-12-26",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
+      "pushed_at": "2026-12-27",
       "open_issues": 19,
       "license": "MIT",
       "topics": [
@@ -3084,8 +3084,8 @@
       "data-science",
       "data-scientists"
     ],
-    "stars": 30429,
-    "forks": 6730,
+    "stars": 30431,
+    "forks": 6729,
     "language": "Other",
     "published_date": "2014-07-05",
     "discovered_date": "2026-11-13",
@@ -3125,15 +3125,15 @@
       "image-processing",
       "opencv"
     ],
-    "stars": 92202,
-    "forks": 57204,
+    "stars": 92207,
+    "forks": 57205,
     "language": "C++",
     "published_date": "2012-07-19",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 3108,
+      "open_issues": 3128,
       "license": "Apache-2.0",
       "topics": [
         "c-plus-plus",
@@ -3162,13 +3162,13 @@
       "inference"
     ],
     "stars": 58399,
-    "forks": 17398,
+    "forks": 17399,
     "language": "Python",
     "published_date": "2020-05-18",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-27",
       "open_issues": 17,
       "license": "AGPL-3.0",
       "topics": [
@@ -3208,15 +3208,15 @@
       "deep-learning",
       "distributed-computing"
     ],
-    "stars": 41424,
-    "forks": 4490,
+    "stars": 41423,
+    "forks": 4492,
     "language": "Python",
     "published_date": "2021-10-28",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 398,
+      "open_issues": 401,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -3252,14 +3252,14 @@
       "image2image"
     ],
     "stars": 35201,
-    "forks": 7623,
+    "forks": 7626,
     "language": "Python",
     "published_date": "2022-05-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-24",
-      "open_issues": 1823,
+      "open_issues": 1826,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -3297,8 +3297,8 @@
       "cloud-ml",
       "computer-systems"
     ],
-    "stars": 30633,
-    "forks": 3709,
+    "stars": 30659,
+    "forks": 3713,
     "language": "Python",
     "published_date": "2023-09-06",
     "discovered_date": "2026-11-13",
@@ -3392,15 +3392,15 @@
       "boundingbox",
       "computer-vision"
     ],
-    "stars": 28927,
-    "forks": 3839,
+    "stars": 28930,
+    "forks": 3841,
     "language": "TypeScript",
     "published_date": "2019-06-19",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 1024,
+      "open_issues": 1026,
       "license": "Apache-2.0",
       "topics": [
         "annotation",
@@ -3443,15 +3443,15 @@
       "quantization",
       "speech-recognition"
     ],
-    "stars": 27849,
-    "forks": 2473,
+    "stars": 27871,
+    "forks": 2476,
     "language": "Python",
     "published_date": "2023-02-11",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-21",
-      "open_issues": 64,
+      "open_issues": 61,
       "license": "MIT",
       "topics": [
         "deep-learning",
@@ -3482,15 +3482,15 @@
       "interpretability",
       "machine-learning"
     ],
-    "stars": 25951,
-    "forks": 3858,
+    "stars": 25953,
+    "forks": 3862,
     "language": "Jupyter Notebook",
     "published_date": "2016-11-22",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 1082,
+      "pushed_at": "2026-12-27",
+      "open_issues": 1088,
       "license": "MIT",
       "topics": [
         "deep-learning",
@@ -3521,14 +3521,14 @@
       "neural-network"
     ],
     "stars": 24164,
-    "forks": 6024,
+    "forks": 6025,
     "language": "C++",
     "published_date": "2016-08-15",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 1528,
+      "open_issues": 1529,
       "license": "Apache-2.0",
       "topics": [
         "deep-learning",
@@ -3559,15 +3559,15 @@
       "caffe",
       "darknet"
     ],
-    "stars": 24268,
-    "forks": 4593,
+    "stars": 24280,
+    "forks": 4595,
     "language": "C++",
     "published_date": "2017-06-30",
     "discovered_date": "2026-11-13",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-23",
-      "open_issues": 1411,
+      "pushed_at": "2026-12-27",
+      "open_issues": 1413,
       "license": "NOASSERTION",
       "topics": [
         "android",
@@ -3907,8 +3907,8 @@
       "computer-vision",
       "deep-learning"
     ],
-    "stars": 72235,
-    "forks": 14175,
+    "stars": 72254,
+    "forks": 14181,
     "language": "Jupyter Notebook",
     "published_date": "2021-03-03",
     "discovered_date": "2026-11-16",
@@ -3948,7 +3948,7 @@
       "deep-learning",
       "machine-learning"
     ],
-    "stars": 31566,
+    "stars": 31565,
     "forks": 3959,
     "language": "Python",
     "published_date": "2019-03-31",
@@ -3956,7 +3956,7 @@
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 1299,
+      "open_issues": 1305,
       "license": "Apache-2.0",
       "topics": [
         "ai",
@@ -3986,15 +3986,15 @@
       "multiagent",
       "trading"
     ],
-    "stars": 127504,
-    "forks": 24283,
+    "stars": 127558,
+    "forks": 24288,
     "language": "Python",
     "published_date": "2024-12-28",
     "discovered_date": "2026-11-17",
     "score": 9.9,
     "metadata": {
       "pushed_at": "2026-12-23",
-      "open_issues": 188,
+      "open_issues": 192,
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -4023,8 +4023,8 @@
       "docx",
       "epub"
     ],
-    "stars": 41357,
-    "forks": 3011,
+    "stars": 41360,
+    "forks": 3010,
     "language": "Python",
     "published_date": "2023-10-30",
     "discovered_date": "2026-11-17",
@@ -4247,8 +4247,8 @@
       "data-science",
       "deep-learning"
     ],
-    "stars": 34168,
-    "forks": 4782,
+    "stars": 34171,
+    "forks": 4783,
     "language": "Python",
     "published_date": "2014-07-03",
     "discovered_date": "2026-11-22",
@@ -4295,8 +4295,8 @@
       "chatgpt",
       "claude"
     ],
-    "stars": 84772,
-    "forks": 6769,
+    "stars": 84936,
+    "forks": 6782,
     "language": "Python",
     "published_date": "2026-01-18",
     "discovered_date": "2026-11-25",
@@ -4377,7 +4377,7 @@
       "gpu",
       "machine-learning"
     ],
-    "stars": 28298,
+    "stars": 28300,
     "forks": 7620,
     "language": "Jupyter Notebook",
     "published_date": "2017-09-09",
@@ -4416,15 +4416,15 @@
       "artificial-intelligence-algorithms",
       "computer-science"
     ],
-    "stars": 35001,
-    "forks": 7938,
+    "stars": 35003,
+    "forks": 7937,
     "language": "C++",
     "published_date": "2016-07-16",
     "discovered_date": "2026-11-28",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 73,
+      "pushed_at": "2026-12-27",
+      "open_issues": 70,
       "license": "MIT",
       "topics": [
         "algorithm",
@@ -4691,8 +4691,8 @@
       "gemini-api",
       "gemini-platform"
     ],
-    "stars": 18180,
-    "forks": 4570,
+    "stars": 18184,
+    "forks": 4571,
     "language": "Jupyter Notebook",
     "published_date": "2023-05-05",
     "discovered_date": "2026-11-13",
@@ -4776,8 +4776,8 @@
       "penetration-testing",
       "python"
     ],
-    "stars": 17146,
-    "forks": 3076,
+    "stars": 17149,
+    "forks": 3079,
     "language": "Python",
     "published_date": "2023-02-27",
     "discovered_date": "2026-12-24",
@@ -4810,8 +4810,8 @@
       "machine-learning",
       "python"
     ],
-    "stars": 56935,
-    "forks": 13623,
+    "stars": 56936,
+    "forks": 13624,
     "language": "Python",
     "published_date": "2017-03-03",
     "discovered_date": "2026-12-24",
@@ -4845,15 +4845,15 @@
       "coding-agent",
       "deepseek"
     ],
-    "stars": 80667,
-    "forks": 3364,
+    "stars": 81588,
+    "forks": 3400,
     "language": "Dart",
     "published_date": "2026-10-25",
     "discovered_date": "2026-12-25",
     "score": 9.9,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 2208,
+      "pushed_at": "2026-12-27",
+      "open_issues": 2185,
       "license": "AGPL-3.0",
       "topics": [
         "ai-agent",
@@ -4887,7 +4887,7 @@
       "llm",
       "llms"
     ],
-    "stars": 30777,
+    "stars": 30779,
     "forks": 6959,
     "language": "Jupyter Notebook",
     "published_date": "2024-06-28",
@@ -5053,15 +5053,15 @@
       "fingpt",
       "large-language-models"
     ],
-    "stars": 8652,
-    "forks": 1470,
+    "stars": 8655,
+    "forks": 1473,
     "language": "Python",
     "published_date": "2024-02-27",
     "discovered_date": "2026-12-01",
     "score": 9.8,
     "metadata": {
       "pushed_at": "2026-12-24",
-      "open_issues": 92,
+      "open_issues": 94,
       "license": "Apache-2.0",
       "topics": [
         "aiagent",
@@ -5328,7 +5328,7 @@
       "data-mining",
       "fraud"
     ],
-    "stars": 9476,
+    "stars": 9477,
     "forks": 1795,
     "language": "Python",
     "published_date": "2018-05-16",
@@ -5490,7 +5490,7 @@
       "instruction-tuning",
       "large-language-models"
     ],
-    "stars": 18101,
+    "stars": 18102,
     "forks": 1141,
     "language": "Other",
     "published_date": "2023-05-19",
@@ -5534,15 +5534,15 @@
       "automl",
       "code-optimization"
     ],
-    "stars": 8137,
+    "stars": 8136,
     "forks": 1287,
     "language": "Python",
     "published_date": "2025-05-15",
     "discovered_date": "2026-12-26",
     "score": 9.7,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 99,
+      "pushed_at": "2026-12-27",
+      "open_issues": 101,
       "license": "Apache-2.0",
       "topics": [
         "algorithm-discovery",
@@ -5585,15 +5585,15 @@
       "data-processing",
       "data-science"
     ],
-    "stars": 7364,
-    "forks": 510,
+    "stars": 7363,
+    "forks": 511,
     "language": "Python",
     "published_date": "2023-08-01",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 298,
+      "open_issues": 299,
       "license": "Apache-2.0",
       "topics": [
         "data",
@@ -5679,15 +5679,15 @@
       "natural-language-processing",
       "sequence-modeling"
     ],
-    "stars": 6182,
-    "forks": 915,
+    "stars": 6183,
+    "forks": 916,
     "language": "Python",
     "published_date": "2023-12-20",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 252,
+      "open_issues": 253,
       "license": "MIT",
       "topics": [
         "large-language-models",
@@ -5956,8 +5956,8 @@
       "huggingface",
       "huggingface-transformers"
     ],
-    "stars": 6631,
-    "forks": 817,
+    "stars": 6636,
+    "forks": 818,
     "language": "Python",
     "published_date": "2024-02-23",
     "discovered_date": "2026-11-27",
@@ -6531,14 +6531,14 @@
       "llms"
     ],
     "stars": 6377,
-    "forks": 586,
+    "forks": 587,
     "language": "Python",
     "published_date": "2024-06-03",
     "discovered_date": "2026-11-13",
     "score": 9.6,
     "metadata": {
       "pushed_at": "2026-12-26",
-      "open_issues": 27,
+      "open_issues": 28,
       "license": "MIT",
       "topics": [
         "ai",
@@ -6657,7 +6657,7 @@
       "deep-learning",
       "large-language-models"
     ],
-    "stars": 5567,
+    "stars": 5568,
     "forks": 683,
     "language": "Python",
     "published_date": "2024-11-13",
@@ -6697,7 +6697,7 @@
       "deep-learning",
       "interview"
     ],
-    "stars": 5488,
+    "stars": 5491,
     "forks": 512,
     "language": "Python",
     "published_date": "2023-10-14",
@@ -6705,7 +6705,7 @@
     "score": 9.5,
     "metadata": {
       "pushed_at": "2026-12-27",
-      "open_issues": 2,
+      "open_issues": 3,
       "license": "GPL-3.0",
       "topics": [
         "ai-agent",
@@ -6961,15 +6961,15 @@
       "computer-vision",
       "evaluation"
     ],
-    "stars": 4527,
-    "forks": 860,
+    "stars": 4528,
+    "forks": 861,
     "language": "Python",
     "published_date": "2023-12-01",
     "discovered_date": "2026-11-13",
     "score": 9.5,
     "metadata": {
       "pushed_at": "2026-12-25",
-      "open_issues": 430,
+      "open_issues": 434,
       "license": "Apache-2.0",
       "topics": [
         "chatgpt",
@@ -7060,15 +7060,15 @@
       "evaluation",
       "large-language-models"
     ],
-    "stars": 4538,
-    "forks": 766,
+    "stars": 4540,
+    "forks": 767,
     "language": "Python",
     "published_date": "2024-03-07",
     "discovered_date": "2026-11-13",
     "score": 9.4,
     "metadata": {
-      "pushed_at": "2026-12-26",
-      "open_issues": 77,
+      "pushed_at": "2026-12-27",
+      "open_issues": 92,
       "license": "NOASSERTION",
       "topics": [
         "agi",
