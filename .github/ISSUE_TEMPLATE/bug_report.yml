@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a bug in CortexRadar ingestion, processing, or dashboard generation.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Run `python main.py`\n2. Observe error..."
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version & OS
+      placeholder: "Python 3.12, Ubuntu 24.04"

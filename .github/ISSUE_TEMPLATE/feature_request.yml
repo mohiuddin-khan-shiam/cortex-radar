@@ -1,0 +1,17 @@
+name: Feature / Source Request
+description: Suggest a new AI/ML research feed, developer tool source, or radar feature.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Feature or data source proposal
+      description: Describe the public feed, source, or capability you'd like added.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is it useful?
+    validations:
+      required: true
