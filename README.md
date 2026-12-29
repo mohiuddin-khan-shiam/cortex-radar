@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-28` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2026-12-29` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 330.7k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 276.8k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 224.7k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 191.7k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 331.3k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 277.1k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 225.2k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 191.8k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.8k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Si...](https://arxiv.org/abs/2612.41437)** | 🎯 RL & Optimization | `⚡ 9.8` | We introduce RUA-R1, a generalist RUA trained from Qwen3. |
-| **07** | `📄 Paper` | **[GeoPlan: Geometric Foundation Model as a Planner](https://arxiv.org/abs/2612.41410)** | 🤖 Agents & Systems | `⚡ 9.8` | We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-... |
-| **08** | `📄 Paper` | **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General ...](https://arxiv.org/abs/2612.41368)** | 🧠 LLMs & Reasoning | `⚡ 9.8` | Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harn... |
-| **09** | `📄 Paper` | **[Rethinking Scene Graphs in the Foundation Model Era: From Visu...](https://arxiv.org/abs/2612.41457)** | 👁️ Vision & Multimodal | `⚡ 9.2` | Scene graphs were introduced to describe the objects in an image and the relations between them. |
-| **10** | `📄 Paper` | **[ProDigi: Towards Generalized Dexterous Manipulation with Agent...](https://arxiv.org/abs/2612.41434)** | 🤖 Agents & Systems | `⚡ 9.2` | we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. |
+| **06** | `📄 Paper` | **[DSparse: Long-Context KV Retrieval for Parallel Speculative De...](https://arxiv.org/abs/2612.45354)** | 🧠 LLMs & Reasoning | `⚡ 9.2` | we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from t... |
+| **07** | `📄 Paper` | **[FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-I...](https://arxiv.org/abs/2612.45300)** | ⚡ Dev Tools & Infra | `⚡ 9.2` | We present FastRSI, a removable closed-loop optimization system for unmodified production inference engines behind a five-metho... |
+| **08** | `📄 Paper` | **[Piece by Piece: Automatic Multimodal Registration of Unplaced ...](https://arxiv.org/abs/2612.45350)** | 👁️ Vision & Multimodal | `⚡ 9.0` | We propose a fully automatic, coarse-to-fine registration framework with three contributions. |
+| **09** | `📄 Paper` | **[Nearly Minimax Optimal Reinforcement Learning for Two-Player Z...](https://arxiv.org/abs/2612.45316)** | 🎯 RL & Optimization | `⚡ 9.0` | we propose UE-CCE-LSVI, which computes an *uncertainty envelope* that upper-bounds the value gap in all future episodes. |
+| **10** | `📄 Paper` | **[Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video ...](https://arxiv.org/abs/2612.45392)** | 🤖 Agents & Systems | `⚡ 8.9` | We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
