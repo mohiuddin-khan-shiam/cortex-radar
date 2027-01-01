@@ -37,20 +37,20 @@ Every day, over **800+ new AI/ML papers** are uploaded to arXiv and **thousands 
 The table below is generated and refreshed autonomously every 24 hours.
 
 <!-- START_DAILY_UPDATE -->
-> 📡 **Latest Daily Radar Digest:** `2026-12-31` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
+> 📡 **Latest Daily Radar Digest:** `2027-01-01` | [🌐 Open Interactive Web Dashboard](https://cortexradar.github.io/cortex-radar/) | [📁 Browse Archives](archives/)
 
 | # | Type | Discovery / Project | Category | Signal / Stars | Key Contribution (TL;DR) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 332.4k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
-| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 278.4k` | The agent that grows with you. |
-| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 226.8k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
-| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 192.0k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.8k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
-| **06** | `📄 Paper` | **[A Unified 3D Generation Model for the Agent Era](https://arxiv.org/abs/2612.49085)** | 🤖 Agents & Systems | `⚡ 9.6` | In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly co... |
-| **07** | `📄 Paper` | **[Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving...](https://arxiv.org/abs/2612.49047)** | 🎯 RL & Optimization | `⚡ 9.2` | Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspect... |
-| **08** | `📄 Paper` | **[Do We Need Agents at Test Time? Rethinking Agentic Vision-and-...](https://arxiv.org/abs/2612.49133)** | 🤖 Agents & Systems | `⚡ 8.9` | Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods r... |
-| **09** | `📄 Paper` | **[Learning When to Forget at Long Contexts](https://arxiv.org/abs/2612.49109)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. |
-| **10** | `📄 Paper` | **[Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching](https://arxiv.org/abs/2612.49134)** | 👁️ Vision & Multimodal | `⚡ 8.8` | Finding the same point in two views of a scene is a natural test of a vision model. |
+| **01** | `⭐ Repo` | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 🤖 Agents & Systems | `⭐ 332.8k` | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Clau... |
+| **02** | `⭐ Repo` | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 🤖 Agents & Systems | `⭐ 278.6k` | The agent that grows with you. |
+| **03** | `⭐ Repo` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | ⚡ Dev Tools & Infra | `⭐ 227.7k` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, o... |
+| **04** | `⭐ Repo` | **[ollama/ollama](https://github.com/ollama/ollama)** | 🧠 LLMs & Reasoning | `⭐ 192.1k` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| **05** | `⭐ Repo` | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 🤖 Agents & Systems | `⭐ 188.9k` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with... |
+| **06** | `📄 Paper` | **[Clio: Long Video Generation with Memory Caching](https://arxiv.org/abs/2612.51179)** | 👁️ Vision & Multimodal | `⚡ 9.5` | We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. |
+| **07** | `📄 Paper` | **[PersonalOSWorld: Benchmarking Persistent Personal Agents in Re...](https://arxiv.org/abs/2612.51073)** | 🌐 Open Models & Data | `⚡ 9.2` | We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. |
+| **08** | `📄 Paper` | **[DreamOne: Video-Only Dreaming Enables Self-Improving Unified W...](https://arxiv.org/abs/2612.51192)** | 👁️ Vision & Multimodal | `⚡ 8.9` | we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities ... |
+| **09** | `📄 Paper` | **[Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations ... |
+| **10** | `📄 Paper` | **[Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutr...](https://arxiv.org/abs/2612.51113)** | 🧠 LLMs & Reasoning | `⚡ 8.9` | Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit... |
 
 *Updated automatically every 24 hours at 02:00 UTC via [GitHub Actions](.github/workflows/daily_update.yml).*
 <!-- END_DAILY_UPDATE -->
